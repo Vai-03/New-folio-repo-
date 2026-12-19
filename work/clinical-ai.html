@@ -52,6 +52,7 @@
 
       <dl class="meta">
         <div><dt>My role</dt><dd>Product designer: research, conversation model, UI, prototype, deck</dd></div>
+        <div><dt>Research</dt><dd>1 psychiatrist interview, desk and market research</dd></div>
         <div><dt>Users</dt><dd>Psychiatrists and the multidisciplinary team (MDT)</dd></div>
         <div><dt>Platform</dt><dd>Desktop web app with an embedded AI agent</dd></div>
         <div><dt>Domain</dt><dd>Outpatient mental health, UK</dd></div>
@@ -125,9 +126,10 @@
 
         <section class="cs" id="pu-research" aria-labelledby="pu-research-h">
           <p class="kicker"><b>03</b>Research</p>
-          <h2 id="pu-research-h">A fast-growing market with a gap in it</h2>
+          <h2 id="pu-research-h">One psychiatrist, a lot of reading, and a gap in the market</h2>
           <div class="prose">
-            <p>I started by looking at the market and at what already exists. AI in mental health is growing quickly: the deck I put together for stakeholders cites forecasts of AI-powered mental health growing from around $767M in 2026 to $7.8B by 2034. Healthcare providers and payers make up the biggest group of buyers. In the UK, long NHS waiting lists create extra demand for private psychiatry.</p>
+            <p>I interviewed one psychiatrist. That's not a sample size, and I won't pretend it is. So I treated the interview as a way to check my thinking, and did most of the work through desk research: Psych UK's own website and services, and whatever I could find about how psychiatrists actually spend their day. I looked at how they talk to patients and how they test them, what data they need in front of them, which decisions they make, how they tend to approach medication, and the full journey from referral to follow-up.</p>
+            <p>Next, I looked at the market and at what already exists. AI in mental health is growing quickly: the deck I put together for stakeholders cites forecasts of AI-powered mental health growing from around $767M in 2026 to $7.8B by 2034. Healthcare providers and payers make up the biggest group of buyers. In the UK, long NHS waiting lists create extra demand for private psychiatry.</p>
             <p>The competitive scan was the turning point. Wysa, Woebot, Youper, Earkick, Ash, Therabot and Limbic are almost all <strong>patient-facing</strong>: chat companions, CBT exercises, mood tracking. Very little is built for the <strong>psychiatrist</strong> sitting with a complex caseload and a team to coordinate. That's the gap this product goes after.</p>
           </div>
           <div class="grid grid--3 rv">
@@ -312,7 +314,7 @@
           <p class="kicker"><b>10</b>Outcome</p>
           <h2 id="pu-outcome-h">What I delivered, and how I'd judge it</h2>
           <div class="prose">
-            <p>I delivered a high-fidelity prototype of the full clinician workspace (triage, patient overview, AI consultation, alerts, team sharing and access control), along with the conversation model behind the assistant and a stakeholder deck covering the market, the competition and the case for a clinician-facing product.</p>
+            <p>The scope was deliberate: give the psychiatrist everything they need to know about the patient, let them work with that data, complete the documentation and get recommendations. I delivered a high-fidelity prototype of the full clinician workspace (triage, patient overview, AI consultation, alerts, team sharing and access control), along with the conversation model behind the assistant and a stakeholder deck covering the market, the competition and the case for a clinician-facing product.</p>
           </div>
           <div class="honest rv">
             <b>Being straight about this</b>
@@ -332,7 +334,8 @@
           <h2 id="pu-reflection-h">What designing for clinicians taught me</h2>
           <ol class="lessons rv">
             <li><div><h3>Sample data deserves real care</h3><p>In healthcare, a wrong pronoun or the wrong patient ID in a mock-up isn't a small slip. It's exactly the kind of error the product exists to prevent. Next time I'd build one realistic, internally consistent synthetic patient and use them on every screen.</p></div></li>
-            <li><div><h3>I'd test with psychiatrists earlier</h3><p>Most of my early thinking came from market research and desk research. The questions clinicians actually ask, like the one about SSRI reactions, should come from watching them prepare for real consultations, not from my guesses.</p></div></li>
+            <li><div><h3>One interview isn't research</h3><p>Talking to one psychiatrist helped me get the vocabulary and priorities right, but most of my understanding was secondhand. Next time I'd speak to at least five clinicians and sit in on how they prepare for consultations, so questions like the SSRI one come from watching them work, not from my reading.</p></div></li>
+            <li><div><h3>The session itself is the next frontier</h3><p>The scope here was giving the psychiatrist enough about the patient, letting them work with that data, completing documentation and getting recommendations. The part I'd push further is the consultation itself: recording the session, turning it into insights, and sharing those with the rest of the MDT automatically. Right now sharing is a deliberate step the clinician takes after the session. It should flow straight out of the session.</p></div></li>
             <li><div><h3>Uncertainty needs its own visual language</h3><p>I used labels and protocol tags to show where answers come from. The next step is showing confidence itself, so a guess never looks the same as a fact from the record.</p></div></li>
           </ol>
           <div class="cta-row">
