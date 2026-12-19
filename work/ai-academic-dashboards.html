@@ -22,6 +22,7 @@
   .v2.sg { --sf: #6b4fd8; --sf-soft: #ebe5fb;
     --stage: radial-gradient(120% 90% at 85% 0%, #e2d6ff 0%, transparent 60%), radial-gradient(90% 80% at 0% 100%, #f8d4e6 0%, transparent 55%), #eee9fb; }
   .v2.sg .stage { max-height: 640px; }
+  .v2.sg .stage .browser--front { top: 9%; bottom: auto; border-radius: 12px; }
   .v2.sg .tradeoff { background: #efeafc; } .v2.sg .tradeoff b { color: #4a35a8; }
   .v2.sg .timeline div:nth-child(3) { border-color: #cbbcf6; }
   .v2 .timeline--5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
@@ -82,7 +83,7 @@
 
       <div class="stage rv" aria-label="Singularis WoW screens">
         <figure class="browser browser--back"><img src="/assets/sg/wow-intel.jpg" alt="WoW Intelligence: job-market dashboard with sectors, hiring organisations, vacancies, job roles and top hiring sectors" width="625" height="664" fetchpriority="high"></figure>
-        <figure class="browser browser--front"><img src="/assets/sg/analytics.jpg" alt="Student insights and analytics: bank of credits, skills insights, recommendations and experiences in progress" width="581" height="736"></figure>
+        <figure class="browser browser--front"><img src="/assets/sg/aspire-dash.jpg" alt="Aspirations and goals page with the student’s ambition, goals, tasks and progress" width="799" height="1432"></figure>
       </div>
     </div>
   </section>
@@ -216,24 +217,49 @@
           <p class="kicker"><b>06</b>The aspiration engine</p>
           <h2 id="sg-aspire-h">Breaking a big ambition into the next small step</h2>
           <div class="prose">
-            <p>The aspiration agent is the heart of the student experience. A student sets one big career goal, and the agent breaks it into goals, then milestones, then tasks, each with a measure the student can actually hit. That goal then shapes the rest of the product: the programmes page opens with <em>"Your career goal is to start a career as a Data Analyst"</em> and recommends bootcamps that match.</p>
+            <p>The aspiration engine is the heart of the student experience, and it has two parts. <strong>Aspirations and goals</strong> is the planner: a student writes their ambition in their own words, and the AI helps break it into goals and tasks with a progress tracker. The <strong>aspiration agent</strong> is the conversation: a "Discovery hub" where students ask open questions about careers and learning, and save what they find into workspaces.</p>
+            <p>I designed it around a persona we called Maria Jonas, whose aspiration reads: <em>"I want to become a pioneering data science author. My dream is to write a book and become famous."</em> That's a wonderful ambition and a terrible to-do list, and the product's job is to turn the first into the second.</p>
           </div>
-          <div class="tree rv" aria-label="Example of how a goal is broken down">
-            <div class="lvl lvl--1"><div class="node"><small>Aspiration</small>Start a career as a data analyst</div></div>
-            <div class="arrow">↓ the agent breaks it into goals</div>
-            <div class="lvl lvl--2">
-              <div class="node"><small>Goal 1</small>Get confident with SQL and Python<div class="bar"><i style="width:70%"></i></div></div>
-              <div class="node"><small>Goal 2</small>Build a portfolio of two real analyses<div class="bar"><i style="width:35%"></i></div></div>
-              <div class="node"><small>Goal 3</small>Apply to five matched roles<div class="bar"><i style="width:10%"></i></div></div>
+
+          <div class="decision rv">
+            <div>
+              <span class="decision__n">The planner</span>
+              <h3>The ambition stays in the student's words</h3>
+              <p>The page opens with the student's own sentence at the top, over a photo they choose. Below it are the counts that matter (12 goals, 35 tasks, overall progress) and a card for each goal, like "Conduct my first hackathon" or "Write first draft of my book", each with its tasks and a due date. A "What I am into" panel on the right stores interests, priorities, learning style and hobbies, which the AI uses to make better suggestions.</p>
+              <div class="tradeoff"><b>Why</b>People commit to goals they wrote themselves. The AI structures the ambition, but it never rewrites it.</div>
             </div>
-            <div class="arrow">↓ each goal becomes milestones and tasks</div>
-            <div class="lvl lvl--3">
-              <div class="node"><ul><li class="done">Finish "SQL Query Mastery" assessment</li><li class="done">Python essentials test</li><li>Data analysis challenge</li></ul></div>
-              <div class="node"><ul><li class="done">Pick a public dataset</li><li>Publish analysis to portfolio</li><li>Get mentor feedback</li></ul></div>
-              <div class="node"><ul><li>Reach 60% career readiness</li><li>Tailor profile to role</li><li>Follow up on applications</li></ul></div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/sg/aspire-dash.jpg" alt="Aspirations and goals: the student's ambition, 12 goals and 35 tasks, goal cards with task progress, interests panel and recommendations" width="799" height="1432" loading="lazy"></figure></div>
+          </div>
+
+          <div class="decision decision--flip rv">
+            <div>
+              <span class="decision__n">AI suggestions</span>
+              <h3>The AI suggests, the student picks</h3>
+              <p>"Suggest goals" asks the model to propose goals and tasks based on the aspiration and the student's interests. They arrive as a checklist, not a finished plan. Under "35 hours test coding", for example, it might suggest a Python beginner certification and a coding fundamentals course. The student ticks what fits and adds the selected items. "Add manually" is always next to it, so the AI is a shortcut, never a requirement.</p>
+              <div class="tradeoff"><b>Trade-off</b>Auto-generating a full plan would look more impressive in a demo. Making students choose is slower, but it means every goal on the page is one they agreed to.</div>
+            </div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/sg/aspire-suggest.jpg" alt="Goals and task suggestions panel with AI-proposed tasks as checkboxes and an add selected button" width="799" height="796" loading="lazy"></figure></div>
+          </div>
+
+          <div class="decision rv">
+            <div>
+              <span class="decision__n">The agent</span>
+              <h3>A conversation that leads somewhere</h3>
+              <p>The Discovery hub greets the student by name and offers modes (deep search, learn, careers, sources) so they don't face a blank box. Answers are structured into steps with a separate Sources tab. When a question is vague, a nudge says the agent can do better with more detail, and every answer carries a reminder that the agent can make mistakes. Useful answers can be saved into workspaces, which are folders for notes, research and drafts, so the conversation adds to their plan instead of vanishing into chat history.</p>
+              <div class="tradeoff"><b>Trade-off</b>Workspaces add a whole organising layer to a chat product. My research into tools like Myndo and Goodnotes showed how much value comes from being able to find and reuse saved material, so I thought it was worth the extra complexity.</div>
+            </div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/sg/agent-chat.jpg" alt="Discovery hub: a structured answer to 'What is the best way to become a self-taught designer?' with sources and a prompt box with modes" width="720" height="770" loading="lazy"></figure></div>
+          </div>
+
+          <div class="gallery">
+            <div class="gallery__head"><h3>More of the aspiration engine</h3><p>The empty state, the agent's home, workspaces and sharing a goal.</p></div>
+            <div class="duo">
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/sg/aspire-empty.jpg" alt="Empty state: add your aspiration here, with recommendations below" width="804" height="828" loading="lazy"></div><figcaption>Starting from nothing: an invitation, not a blank page</figcaption></figure>
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/sg/agent-home.jpg" alt="Aspiration agent home greeting Maria with modes and recommended reading" width="729" height="563" loading="lazy"></div><figcaption>The agent's home, with modes and recommendations</figcaption></figure>
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/sg/agent-workspace.jpg" alt="Workspace folder organisation for saved research" width="729" height="877" loading="lazy"></div><figcaption>Workspaces keep useful answers</figcaption></figure>
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/sg/aspire-celebrate.jpg" alt="Share aspiration modal with a target illustration" width="760" height="556" loading="lazy"></div><figcaption>Sharing an aspiration with a mentor or friend</figcaption></figure>
             </div>
           </div>
-          <p class="cap">An illustrative example of how the engine structures a goal. The tasks link to real modules: assessments, the portfolio and the jobs board.</p>
         </section>
 
         <section class="cs" id="sg-decisions" aria-labelledby="sg-decisions-h">
