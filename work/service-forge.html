@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Service Forge — Vaishnavi Vidwans</title>
-<meta name="description" content="A shared service board for kitchens, operations teams, and vendors—built around the one thing everyone needs to trust: ticket state.">
+<title>Service Forge: a repair marketplace for restaurant equipment — Vaishnavi Vidwans</title>
+<meta name="description" content="Two mobile apps and two web portals that connect restaurants with on-demand service engineers, and give owners a live view of equipment health, spend and revenue. Designed end to end in two weeks.">
 <meta property="og:title" content="Service Forge — Vaishnavi Vidwans">
-<meta property="og:description" content="A shared service board for kitchens, operations teams, and vendors—built around the one thing everyone needs to trust: ticket state.">
-<meta property="og:type" content="website">
+<meta property="og:description" content="A gig marketplace for restaurant equipment repair: staff app, engineer app, owner portal and super admin. Designed end to end in two weeks.">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://vaishnavi-folio-psi.vercel.app/work/service-forge">
 <meta property="og:image" content="https://vaishnavi-folio-psi.vercel.app/assets/cover-service-forge.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -15,10 +15,11 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Playfair+Display:ital,wght@1,500..800&amp;family=Geist+Mono:wght@400..600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,300..800&amp;family=Playfair+Display:ital,wght@1,500..800&amp;family=Geist+Mono:wght@400..600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/case.css">
+<link rel="stylesheet" href="/assets/case-v2.css">
 </head>
-<body>
+<body class="v2">
 <a class="skip" href="#main">Skip to content</a>
 <div class="progress" aria-hidden="true"></div>
 
@@ -36,70 +37,361 @@
 </div>
 
 <main id="main">
-  <section class="case-hero">
+  <!-- ============ HERO ============ -->
+  <section class="hero2">
     <div class="wrap">
       <a class="back" href="/#work">← All work</a>
-      <p class="eyebrow">Restaurant operations · 0→1</p>
+      <p class="eyebrow">Private client · Restaurant services · 0→1</p>
       <h1>Service Forge</h1>
-      <p class="tagline">A shared service board for kitchens, operations teams, and vendors—built around the one thing everyone needs to trust: ticket state.</p>
-      <ul class="pills"><li>Enterprise</li><li>Operations</li><li>Product system</li></ul>
-      <p class="hero-cta"><a class="btn btn--lg btn--cta" href="https://www.figma.com/proto/CdSqBwVrtTrGfykZgJQuNh/Project-Service-Forge?node-id=454-5517&amp;t=kiX98UU8kWcbKnVp-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=16%3A2&amp;starting-point-node-id=86%3A177" target="_blank" rel="noopener">Open the Figma project<span class="arr" aria-hidden="true">↗</span><span class="sr" style="position:absolute;left:-9999px">(opens in a new tab)</span></a></p>
-      <figure class="hero-shot"><img src="/assets/cover-service-forge.jpg" alt="Service Forge admin dashboard with revenue, jobs and chain performance, shown in a browser window" width="1600" height="1200" fetchpriority="high"></figure>
+      <p class="tagline">When a fryer dies at 8pm on a Saturday, a restaurant loses money by the minute. Service Forge finds a verified engineer nearby, tracks the job to the end, and shows the owner what every machine across every branch is worth and costing.</p>
+
+      <dl class="meta">
+        <div><dt>My role</dt><dd>Sole product designer: research, flows, UI, prototype</dd></div>
+        <div><dt>Timeline</dt><dd>2 weeks · June 2026</dd></div>
+        <div><dt>Worked with</dt><dd>Client founder, restaurant owners and staff</dd></div>
+        <div><dt>Shipped</dt><dd>2 mobile apps, 2 web portals, components and a sticker sheet</dd></div>
+        <div><dt>Tools</dt><dd>Figma, Claude</dd></div>
+      </dl>
+
+      <div class="stage rv" aria-label="Service Forge across its surfaces">
+        <figure class="browser"><img src="/assets/sf/admin-overview.jpg" alt="Super admin overview: total revenue INR 12 lakh, 3,000 jobs created, 48 active engineers, a platform revenue curve, top performing restaurant chains and a jobs status breakdown" width="804" height="769" fetchpriority="high"></figure>
+        <figure class="phone phone--a"><img src="/assets/sf/m-booked.jpg" alt="Restaurant staff app: map showing the booked engineer is 10 minutes away" width="192" height="426"></figure>
+        <figure class="phone phone--b"><img src="/assets/sf/m-home.jpg" alt="Restaurant staff app home: 9 live jobs, 20 completed, recently repaired equipment" width="192" height="414"></figure>
+      </div>
     </div>
   </section>
 
   <div class="wrap">
     <div class="case-body">
-      <nav class="toc" aria-label="On this page"><ul>
-        <li><a href="#service-forge-overview" data-jump="service-forge-overview">Overview</a></li>
-        <li><a href="#service-forge-research" data-jump="service-forge-research">Research insights</a></li>
-        <li><a href="#service-forge-personas" data-jump="service-forge-personas">Personas</a></li>
-        <li><a href="#service-forge-journey" data-jump="service-forge-journey">User journey</a></li>
-        <li><a href="#service-forge-approach" data-jump="service-forge-approach">Approach</a></li>
-        <li><a href="#service-forge-solution" data-jump="service-forge-solution">The solution</a></li>
-      </ul></nav>
+      <nav class="toc" aria-label="On this page">
+        <span class="toc__k">On this page</span>
+        <ul>
+          <li><a href="#sf-summary" data-jump="sf-summary">In short</a></li>
+          <li><a href="#sf-context" data-jump="sf-context">The business</a></li>
+          <li><a href="#sf-problem" data-jump="sf-problem">The problem</a></li>
+          <li><a href="#sf-research" data-jump="sf-research">Research</a></li>
+          <li><a href="#sf-people" data-jump="sf-people">Who it's for</a></li>
+          <li><a href="#sf-goals" data-jump="sf-goals">Goals</a></li>
+          <li><a href="#sf-system" data-jump="sf-system">Mapping the system</a></li>
+          <li><a href="#sf-decisions" data-jump="sf-decisions">Key decisions</a></li>
+          <li><a href="#sf-design" data-jump="sf-design">The product</a></li>
+          <li><a href="#sf-outcome" data-jump="sf-outcome">Outcome</a></li>
+          <li><a href="#sf-reflection" data-jump="sf-reflection">Reflection</a></li>
+        </ul>
+      </nav>
+
       <div>
-        <section class="cs" id="service-forge-overview" aria-labelledby="service-forge-overview-h">
-          <span class="cs__no">01 / 06</span>
-          <h2 id="service-forge-overview-h">Project overview</h2>
-          <p class="lead">Restaurant groups were running equipment servicing in chats and spreadsheets. I made the service ticket the centre of gravity: one request, many actors, and a visible state from issue to close.</p>
-          <div class="pair">
-            <div><h3>Objective</h3><p>Create a shared service workflow where restaurant teams and vendors can follow the same request and its status.</p></div>
-            <div><h3>Problem statement</h3><p>Service work was spread across chats and spreadsheets, leaving teams without one trusted view of a ticket’s progress.</p></div>
-            <div><h3>My role</h3><p>UX/UI Designer · Product concept, information architecture, interface system, and clickable prototype.</p></div>
-            <div><h3>Project focus</h3><p>Enterprise · Operations · Product system</p></div>
+        <!-- ============ SUMMARY ============ -->
+        <section class="cs" id="sf-summary" aria-labelledby="sf-summary-h">
+          <p class="kicker"><b>00</b>In short</p>
+          <h2 id="sf-summary-h">One job, four people, four screens</h2>
+          <div class="tldr rv" style="margin-top:32px">
+            <div><small>The problem</small><p>Restaurants in India mostly find repair people through word of mouth. Nobody can say when the technician will arrive or what it will cost, and owners can't see what their equipment is worth.</p></div>
+            <div><small>What I did</small><p>Designed the whole system in two weeks: an app for restaurant staff, an app for service engineers, a portal for restaurant owners, and the client's super admin console.</p></div>
+            <div><small>The key idea</small><p>A repair request is one object with one status. Each person sees it from their own side, and every finished job feeds the owner's picture of their equipment.</p></div>
           </div>
         </section>
-        <section class="cs" id="service-forge-research" aria-labelledby="service-forge-research-h">
-          <span class="cs__no">02 / 06</span>
-          <h2 id="service-forge-research-h">User research insights</h2>
-          <div class="callout"><strong>Project signal</strong><p>The project framing puts the service ticket at the centre: many people may be involved, but everyone needs a visible, trusted state.</p></div>
+
+        <!-- ============ CONTEXT ============ -->
+        <section class="cs" id="sf-context" aria-labelledby="sf-context-h">
+          <p class="kicker"><b>01</b>The business</p>
+          <h2 id="sf-context-h">A gig economy for broken kitchen equipment</h2>
+          <div class="prose">
+            <p>The client wanted to build a marketplace for restaurant repairs. Restaurant staff post a job, like a broken steamer, a dead fridge or a part that needs replacing. A service engineer nearby picks it up and gets paid per job or by the hour. The platform earns on every gig, repair and part order.</p>
+            <p>It's a B2B2C model, so there were four sides to design for, each with a very different idea of what "done" means. Staff want the machine working before the dinner rush. Engineers want steady work and to get paid on time. Owners want to know if they're throwing money at equipment they should replace. And the client, running the platform, needs to see all of it at once.</p>
+          </div>
         </section>
-        <section class="cs" id="service-forge-personas" aria-labelledby="service-forge-personas-h">
-          <span class="cs__no">03 / 06</span>
-          <h2 id="service-forge-personas-h">Key user personas</h2>
-          <div class="personas"><div class="persona"><span class="no">Persona 01</span><h3>Kitchen team</h3><p>Raise a service issue and follow its progress.</p></div><div class="persona"><span class="no">Persona 02</span><h3>Operations team</h3><p>Keep requests visible across restaurant locations.</p></div><div class="persona"><span class="no">Persona 03</span><h3>Service vendor</h3><p>Work from a shared request through to closure.</p></div></div>
-        </section>
-        <section class="cs" id="service-forge-journey" aria-labelledby="service-forge-journey-h">
-          <span class="cs__no">04 / 06</span>
-          <h2 id="service-forge-journey-h">User journey</h2>
-          <ol class="journey"><li><span class="no">01</span><h3>Issue identified</h3><p>A service need is raised by a restaurant team.</p></li><li><span class="no">02</span><h3>One ticket</h3><p>The issue becomes a shared service request.</p></li><li><span class="no">03</span><h3>Work progresses</h3><p>Kitchen, operations, and vendor share ticket state.</p></li><li><span class="no">04</span><h3>Issue closed</h3><p>The request reaches a visible end state.</p></li></ol>
-        </section>
-        <section class="cs" id="service-forge-approach" aria-labelledby="service-forge-approach-h">
-          <span class="cs__no">05 / 06</span>
-          <h2 id="service-forge-approach-h">My approach to problem solving</h2>
-          <ol class="approach">
-            <li><span class="no">01</span><div><h3>Frame the real problem</h3><p>Turn stakeholder noise and user friction into one shared product question.</p></div></li>
-            <li><span class="no">02</span><div><h3>Design the decision surface</h3><p>Make the next useful action obvious, even when the system underneath is not.</p></div></li>
-            <li><span class="no">03</span><div><h3>Bring the system with you</h3><p>Carry patterns and principles beyond a single screen.</p></div></li>
-            <li><span class="no">04</span><div><h3>Leave evidence behind</h3><p>Use research signals and usability findings rather than invented numbers.</p></div></li>
+
+        <!-- ============ PROBLEM ============ -->
+        <section class="cs" id="sf-problem" aria-labelledby="sf-problem-h">
+          <p class="kicker"><b>02</b>The problem</p>
+          <h2 id="sf-problem-h">Repairs run on phone numbers and luck</h2>
+          <div class="prose">
+            <p>Today a restaurant in India keeps its kitchen running through some mix of in-house daily upkeep, independent local technicians, annual maintenance contracts and, more and more, aggregator apps. None of these connect to each other. When I laid out what goes wrong, the same issues came up again and again:</p>
+          </div>
+          <ol class="pains rv">
+            <li><div><b>No verified network</b><span>Most restaurants and dhabas call a local "jugaad" mechanic they heard about from someone else. There's no certification and no track record.</span></div></li>
+            <li><div><b>Long, unknown waits</b><span>Nobody can say when the technician will turn up, especially in smaller towns or on highways.</span></div></li>
+            <li><div><b>No price transparency</b><span>The same repair can cost very different amounts depending on who you call. There's no rate card.</span></div></li>
+            <li><div><b>Spare parts get stuck</b><span>Parts for branded or imported fryers, ovens and fridges often have to come from another city.</span></div></li>
+            <li><div><b>Repair only after it breaks</b><span>Preventive maintenance is rare, especially in small restaurants. So breakdowns, downtime and hidden costs keep happening.</span></div></li>
+            <li><div><b>Patch fixes</b><span>Without proper training, technicians fix the symptom and not the cause, so the same machine breaks again.</span></div></li>
+            <li><div><b>Too many brands, too many specialists</b><span>One kitchen can need a different technician for every brand of machine.</span></div></li>
+            <li><div><b>Downtime hits revenue directly</b><span>A tandoor or a cold room going down during peak hours is lost sales, and thin margins make owners put off fixing things.</span></div></li>
           </ol>
+          <blockquote class="pull rv">
+            <p>"Do we have equipment that's just sitting there unused? How do I maintain all of it? How do I keep track of the restaurant's assets and cash as a manager?"</p>
+            <cite>The questions owners kept coming back to. Keeping track of all this is tiring, and it's more than one person's job.</cite>
+          </blockquote>
         </section>
-        <section class="cs" id="service-forge-solution" aria-labelledby="service-forge-solution-h">
-          <span class="cs__no">06 / 06</span>
-          <h2 id="service-forge-solution-h">The solution</h2>
-          <figure class="hero-shot solution__shot"><img src="/assets/cover-service-forge.jpg" alt="Service Forge admin dashboard with revenue, jobs and chain performance, shown in a browser window" width="1600" height="1200" loading="lazy"></figure>
-          <a class="btn btn--lg btn--cta" href="https://www.figma.com/proto/CdSqBwVrtTrGfykZgJQuNh/Project-Service-Forge?node-id=454-5517&amp;t=kiX98UU8kWcbKnVp-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=16%3A2&amp;starting-point-node-id=86%3A177" target="_blank" rel="noopener">Open the Figma project<span class="arr" aria-hidden="true">↗</span><span class="sr" style="position:absolute;left:-9999px">(opens in a new tab)</span></a>
+
+        <!-- ============ RESEARCH ============ -->
+        <section class="cs" id="sf-research" aria-labelledby="sf-research-h">
+          <p class="kicker"><b>03</b>Research</p>
+          <h2 id="sf-research-h">Two days to understand an industry with no data</h2>
+          <div class="prose">
+            <p>I had about two days for research, so I used three sources. <strong>Interviews with the client</strong>, who knew the restaurant side well and had already spoken to owners. <strong>Desk research</strong> into how restaurants in India handle repairs today, including industry blogs on maintenance culture in dhabas and small kitchens. And <strong>AI-assisted research</strong> with Claude, to quickly map the as-is landscape. I then checked those findings against real sources before keeping them.</p>
+            <p>My plan was to start with large chains that have many branches, the Theobroma or McDonald's kind, because they feel equipment problems at scale. In the end, most of my data came from the client and from desk research. That's thinner than I wanted, and I say more about it below.</p>
+          </div>
+
+          <div class="grid grid--3 rv">
+            <div class="card"><span class="tag">Insight 01</span><h3>The real enemy is uncertainty, not price</h3><p>Owners can live with a repair bill. What they can't plan around is not knowing who's coming, when they'll arrive or whether the fix will last. That made <em>visibility of status</em> the main thing I designed for.</p></div>
+            <div class="card"><span class="tag">Insight 02</span><h3>Equipment is an asset, not just a ticket</h3><p>Every repair says something about the machine: how healthy it is, how much value it has lost, and whether it's worth fixing again. If repairs aren't connected to the asset, owners can't make replace-or-repair decisions.</p></div>
+            <div class="card"><span class="tag">Insight 03</span><h3>The person reporting isn't the person paying</h3><p>Kitchen staff notice the problem, owners pay for it and engineers fix it. Each one needs the same job described differently, so one generic "ticket" view wouldn't work for any of them.</p></div>
+          </div>
+
+          <h3 style="margin-top:56px">How the two weeks went</h3>
+          <div class="timeline rv" role="list">
+            <div role="listitem"><b>Research</b><small>1–2 days</small><p>Client interviews, desk research, as-is mapping</p></div>
+            <div role="listitem"><b>Ideation</b><small>2 days</small><p>Personas, the job lifecycle, flows for all four surfaces</p></div>
+            <div role="listitem"><b>Design</b><small>3 days</small><p>UI for 2 apps and 2 portals, components, stickers</p></div>
+            <div role="listitem"><b>Iterate</b><small>1 day</small><p>Client feedback, scope changes, prototype wiring</p></div>
+          </div>
+          <p class="aside">The rest of the time went into client calls, changes in scope and getting the end-to-end prototype ready.</p>
+        </section>
+
+        <!-- ============ PEOPLE ============ -->
+        <section class="cs" id="sf-people" aria-labelledby="sf-people-h">
+          <p class="kicker"><b>04</b>Who it's for</p>
+          <h2 id="sf-people-h">Four people, one broken machine</h2>
+          <div class="prose">
+            <p>These are proto-personas. They're built from the client's knowledge of their users and from my desk research, not from a full interview study. I made restaurant staff the primary persona: the whole system depends on someone in the kitchen choosing the app over a phone call when something breaks.</p>
+          </div>
+          <div class="grid grid--2 rv">
+            <article class="persona2 persona2--primary">
+              <div class="who"><span class="av" style="background:#e8603c">RS</span><div><h3>Restaurant staff</h3><p class="role">Kitchen or floor team, on their feet all day</p></div></div>
+              <dl>
+                <dt>Needs to</dt><dd>Report a broken machine fast, pick the right engineer, and know when help will arrive.</dd>
+                <dt>Gets in the way</dt><dd>Typing long descriptions mid-shift. Not knowing which engineer is good. Chasing people by phone.</dd>
+                <dt>Success looks like</dt><dd>Snap a photo, get someone booked, and get back to service.</dd>
+              </dl>
+              <p class="surface">→ Staff mobile app</p>
+            </article>
+            <article class="persona2">
+              <div class="who"><span class="av" style="background:#2740e8">SE</span><div><h3>Service engineer</h3><p class="role">Independent technician working gigs</p></div></div>
+              <dl>
+                <dt>Needs to</dt><dd>Find steady jobs nearby, accept or decline them quickly, and track income across restaurants.</dd>
+                <dt>Gets in the way</dt><dd>Turning up without knowing what's wrong. Payments that come late or go missing.</dd>
+                <dt>Success looks like</dt><dd>Knowing the issue before leaving, finishing within the expected time, and getting paid.</dd>
+              </dl>
+              <p class="surface">→ Engineer mobile app</p>
+            </article>
+            <article class="persona2">
+              <div class="who"><span class="av" style="background:#7a2468">RO</span><div><h3>Restaurant owner or branch manager</h3><p class="role">Runs one or many branches</p></div></div>
+              <dl>
+                <dt>Needs to</dt><dd>See total equipment value and health, orders and staff activity, and spot the machine that's about to cost them a service.</dd>
+                <dt>Gets in the way</dt><dd>Equipment information spread across invoices, WhatsApp chats and people's memory.</dd>
+                <dt>Success looks like</dt><dd>Repair or replace decisions backed by numbers, and fewer surprises.</dd>
+              </dl>
+              <p class="surface">→ Manager's web portal</p>
+            </article>
+            <article class="persona2">
+              <div class="who"><span class="av" style="background:#4a6151">SA</span><div><h3>Platform super admin</h3><p class="role">The client, running Service Forge</p></div></div>
+              <dl>
+                <dt>Needs to</dt><dd>See revenue, jobs and engineers across every chain, resolve support tickets, and control who has access.</dd>
+                <dt>Gets in the way</dt><dd>No single view of the business. Loss-making chains and sunk-cost assets stay hidden.</dd>
+                <dt>Success looks like</dt><dd>Spotting a problem chain or a stuck ticket within seconds of logging in.</dd>
+              </dl>
+              <p class="surface">→ Super admin console</p>
+            </article>
+          </div>
+        </section>
+
+        <!-- ============ GOALS ============ -->
+        <section class="cs" id="sf-goals" aria-labelledby="sf-goals-h">
+          <p class="kicker"><b>05</b>Goals</p>
+          <h2 id="sf-goals-h">What we agreed to solve</h2>
+          <div class="grid grid--3 rv">
+            <div class="card"><span class="tag">Business goals</span><h3>For the client</h3><ul><li>Launch a new kind of product in a market with no clear leader</li><li>Earn from gigs, repairs and part orders</li><li>Win over restaurant chains with a prototype that feels ready</li></ul></div>
+            <div class="card"><span class="tag">User goals</span><h3>For the people using it</h3><ul><li>Staff: get a job booked and done on time</li><li>Engineers: find work and get paid</li><li>Owners: save money by keeping an eye on equipment health</li></ul></div>
+            <div class="card"><span class="tag">Design goals</span><h3>For me</h3><ul><li>One status language across all four surfaces</li><li>Show problems first, details on demand</li><li>Warm enough for a kitchen and clear enough for a boardroom</li></ul></div>
+          </div>
+          <ul class="hmw rv">
+            <li>How might we make it easy for <em>admins</em> to monitor restaurant and equipment health, and keep up with job requests, from one web portal?</li>
+            <li>How might we make it simple for <em>service engineers</em> to find gigs, finish them well, and make sure they get paid on time?</li>
+            <li>How might we make it simple for <em>restaurant staff</em> to place a repair or parts request?</li>
+          </ul>
+        </section>
+
+        <!-- ============ SYSTEM ============ -->
+        <section class="cs" id="sf-system" aria-labelledby="sf-system-h">
+          <p class="kicker"><b>06</b>Mapping the system</p>
+          <h2 id="sf-system-h">Following one broken steamer through four apps</h2>
+          <div class="prose">
+            <p>Before I drew any screens, I followed a single job from the moment something breaks to the moment it's paid for, and wrote down who touches it at each step. This map became the spec. Any screen that didn't serve a cell in it got cut.</p>
+          </div>
+          <div class="lanes rv" role="region" aria-label="Job lifecycle across the four surfaces" tabindex="0">
+            <table>
+              <thead><tr><th scope="col"></th><th scope="col">1 · Breaks</th><th scope="col">2 · Request</th><th scope="col">3 · Match</th><th scope="col">4 · On the way</th><th scope="col">5 · On site</th><th scope="col">6 · Close</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Staff app<small>Restaurant staff</small></th><td><span>Picks the machine from the equipment list</span></td><td><span class="hot">3 steps: details, contact, photo</span></td><td><span>Chooses from nearby engineers by rating and wait time</span></td><td><span>Live map, ETA, chat</span></td><td><span>"Jasmine has arrived", timer, photos</span></td><td><span>Invoice, job history</span></td></tr>
+                <tr><th scope="row">Engineer app<small>Service engineer</small></th><td></td><td><span>Gets the request with the chat context</span></td><td><span class="hot">Accepts or rejects</span></td><td><span>Job card: address, expected time, payout</span></td><td><span>Starts and ends job, uploads proof</span></td><td><span>Payment received</span></td></tr>
+                <tr><th scope="row">Manager portal<small>Owner / branch</small></th><td><span class="hot">Critical equipment alert</span></td><td><span>Can create a job directly</span></td><td></td><td></td><td><span>Branch timeline updates</span></td><td><span>Health, value and spend update</span></td></tr>
+                <tr><th scope="row">Super admin<small>Client</small></th><td></td><td><span>Job appears as Pending</span></td><td><span>In progress</span></td><td></td><td></td><td><span>Revenue, chain performance, tickets</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="cap">Swipe sideways on mobile. The highlighted cells are the moments where the job changes hands.</p>
+          <p style="margin-top:28px;font-size:15px;max-width:var(--measure)">Every surface uses the same four job states, with the same colours wherever they appear:</p>
+          <ul class="status">
+            <li style="color:#8a6a00;border-color:#e9c84a;background:#fff6d6">Pending</li>
+            <li style="color:#9a5a00;border-color:#f0a94a;background:#fff0dc">In progress</li>
+            <li style="color:#2f6b3a;border-color:#7cc08a;background:#e8f5ea">Completed</li>
+            <li style="color:#5a5560;border-color:#b5adb8;background:#f0edf1">Cancelled</li>
+          </ul>
+        </section>
+
+        <!-- ============ DECISIONS ============ -->
+        <section class="cs" id="sf-decisions" aria-labelledby="sf-decisions-h">
+          <p class="kicker"><b>07</b>Key decisions</p>
+          <h2 id="sf-decisions-h">The calls that shaped the product</h2>
+
+          <div class="decision rv">
+            <div>
+              <span class="decision__n">Decision 01</span>
+              <h3>Report with a photo, not a long form</h3>
+              <p>A kitchen worker with wet hands won't type "pressure valve on the combi steamer is leaking." So I split the request into three short steps: where and what, who to call, and a photo. The photo does most of the describing. It also means the engineer arrives with the right tools.</p>
+              <div class="tradeoff"><b>Trade-off</b>Three screens means more taps than one long form. But each step fits on one screen with no scrolling, and the progress dots show how close you are to done. In a rush, that matters more than the number of taps.</div>
+            </div>
+            <div class="decision__media">
+              <figure class="phone"><img src="/assets/sf/m-job-2.jpg" alt="Step 2 of 3: enter phone number, caller name and issue" width="192" height="414" loading="lazy"></figure>
+              <figure class="phone"><img src="/assets/sf/m-loading.jpg" alt="Loading screen while the request is sent and engineers are found" width="192" height="426" loading="lazy"></figure>
+            </div>
+          </div>
+
+          <div class="decision decision--flip rv">
+            <div>
+              <span class="decision__n">Decision 02</span>
+              <h3>Answer "when will someone come?" before anyone asks</h3>
+              <p>Uncertainty was the biggest pain point, so matching works more like booking a ride than posting an ad. Staff see nearby engineers with a rating, an average job time and a distance, then pick one. After that the screen turns into a live map with an ETA, plus a chat thread for "do you have the spanner?" questions.</p>
+              <div class="tradeoff"><b>Trade-off</b>Letting staff choose the engineer adds a decision. Auto-assigning would be faster, but in a market where trust is low, seeing who's coming was worth one extra tap.</div>
+            </div>
+            <div class="decision__media">
+              <figure class="phone"><img src="/assets/sf/m-finding.jpg" alt="Choosing an engineer: three nearby engineers with ratings, average time and distance" width="192" height="414" loading="lazy"></figure>
+              <figure class="phone"><img src="/assets/sf/m-chat.jpg" alt="Chat between restaurant staff and the service engineer about a broken oven gauge" width="192" height="414" loading="lazy"></figure>
+            </div>
+          </div>
+
+          <div class="decision rv">
+            <div>
+              <span class="decision__n">Decision 03</span>
+              <h3>Treat equipment as an asset, not a list of repairs</h3>
+              <p>This was the hardest part. The client wanted one place that tracked repairs, equipment health and current value all together. My first attempts crammed everything into the dashboard, and it was impossible to read. So I split it up. The overview gives owners four numbers: total value, average health, orders and active staff. The equipment page holds the detail: a health bar for each machine, purchase value next to current value, depreciation in red, and the next maintenance date.</p>
+              <div class="tradeoff"><b>Trade-off</b>Owners don't get everything on one screen. They get a summary they can actually read, with one click to the detail. A critical-equipment alert makes sure they still can't miss the machine that's about to fail.</div>
+            </div>
+            <div class="decision__media">
+              <figure class="browser browser--full"><img src="/assets/sf/owner-equipment.jpg" alt="Equipment management: 8 machines tracked, $53,190 current value, $16,110 depreciation, with a table of health, value and next maintenance per machine" width="715" height="463" loading="lazy"></figure>
+            </div>
+          </div>
+
+          <div class="decision decision--flip rv">
+            <div>
+              <span class="decision__n">Decision 04</span>
+              <h3>Show what needs attention first, everything else after</h3>
+              <p>Both web portals put problems first. The manager's portal opens on a red banner naming the machine that needs attention now. The admin console's support desk sorts tickets by Critical and Open, and puts Assign to me, Resolve and Escalate right on the ticket, so the admin can act without opening another screen.</p>
+              <div class="tradeoff"><b>Trade-off</b>Alerts lose their power if everything is urgent. I limited the banner to critical equipment only and kept everything else as a calm status chip.</div>
+            </div>
+            <div class="decision__media">
+              <figure class="browser browser--full"><img src="/assets/sf/admin-tickets.jpg" alt="Support tickets: a critical open billing dispute with quick actions to assign, resolve or escalate" width="805" height="522" loading="lazy"></figure>
+            </div>
+          </div>
+
+          <div class="decision rv">
+            <div>
+              <span class="decision__n">Decision 05</span>
+              <h3>Give a gritty industry some warmth</h3>
+              <p>Repair tools usually look like spreadsheets. This one starts in a restaurant, so I made a small sticker sheet of food and engineer characters for the login and empty states. It's a small touch, but it tells you right away which side of the app you're on, and it made the client's demo stand out.</p>
+              <div class="tradeoff"><b>Trade-off</b>Personality can look unserious on admin screens. So the stickers stay on the mobile entry points, and the portals stay quiet and focused on data.</div>
+            </div>
+            <div class="decision__media">
+              <figure class="phone"><img src="/assets/sf/m-login-2.jpg" alt="Login screen with a food bowl sticker character" width="192" height="426" loading="lazy"></figure>
+              <figure class="phone"><img src="/assets/sf/m-login-3.jpg" alt="Login screen with a coffee cup sticker character" width="192" height="426" loading="lazy"></figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ DESIGN ============ -->
+        <section class="cs" id="sf-design" aria-labelledby="sf-design-h">
+          <p class="kicker"><b>08</b>The product</p>
+          <h2 id="sf-design-h">Four surfaces, one system</h2>
+          <div class="prose"><p>Every surface shares the same components, status colours and job card anatomy, so a job looks like the same job whoever is looking at it.</p></div>
+
+          <div class="gallery">
+            <div class="gallery__head"><h3>Restaurant staff app</h3><p>From "it's broken" to "it's paid", without a phone call.</p></div>
+            <div class="strip" tabindex="0" aria-label="Restaurant staff app screens">
+              <figure><div class="phone"><img src="/assets/sf/m-home.jpg" alt="Home with live and completed jobs" width="192" height="414" loading="lazy"></div><figcaption>Home: live jobs and recent repairs</figcaption></figure>
+              <figure><div class="phone"><img src="/assets/sf/m-job-2.jpg" alt="Job request step two" width="192" height="414" loading="lazy"></div><figcaption>Request, step 2 of 3</figcaption></figure>
+              <figure><div class="phone"><img src="/assets/sf/m-finding.jpg" alt="Choose an engineer" width="192" height="414" loading="lazy"></div><figcaption>Choose an engineer</figcaption></figure>
+              <figure><div class="phone"><img src="/assets/sf/m-booked.jpg" alt="Engineer on the way, 10 minutes" width="192" height="426" loading="lazy"></div><figcaption>On the way, live ETA</figcaption></figure>
+              <figure><div class="phone"><img src="/assets/sf/m-arrived.jpg" alt="Jasmine has arrived, job started" width="192" height="415" loading="lazy"></div><figcaption>Arrived, job timer starts</figcaption></figure>
+              <figure><div class="phone"><img src="/assets/sf/m-orders.jpg" alt="Restaurant orders list" width="192" height="415" loading="lazy"></div><figcaption>Jobs and part requests</figcaption></figure>
+              <figure><div class="phone"><img src="/assets/sf/m-invoices.jpg" alt="Invoices list with due and overdue filters" width="192" height="415" loading="lazy"></div><figcaption>Invoices</figcaption></figure>
+              <figure><div class="phone"><img src="/assets/sf/m-invoice.jpg" alt="Invoice detail" width="192" height="414" loading="lazy"></div><figcaption>Invoice detail</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="gallery">
+            <div class="gallery__head"><h3>Service engineer app</h3><p>Gigs, earnings and the restaurants they've served, all in one place.</p></div>
+            <div class="strip" tabindex="0" aria-label="Service engineer app screens">
+              <figure><div class="phone"><img src="/assets/sf/e-dashboard.jpg" alt="Engineer dashboard with live jobs, payments and restaurants served" width="192" height="413" loading="lazy"></div><figcaption>Dashboard</figcaption></figure>
+              <figure><div class="phone"><img src="/assets/sf/e-request.jpg" alt="Customer request with accept or reject" width="192" height="413" loading="lazy"></div><figcaption>Accept or reject, with context</figcaption></figure>
+              <figure><div class="phone"><img src="/assets/sf/e-job.jpg" alt="Job card with timer, payout and expected time" width="192" height="425" loading="lazy"></div><figcaption>Job card and timer</figcaption></figure>
+              <figure><div class="phone"><img src="/assets/sf/e-customers.jpg" alt="Customers list with earnings per restaurant" width="192" height="425" loading="lazy"></div><figcaption>Customers and earnings</figcaption></figure>
+              <figure><div class="phone"><img src="/assets/sf/e-past.jpg" alt="Past orders: 120 gigs, INR 32,000 income" width="192" height="426" loading="lazy"></div><figcaption>Gig history</figcaption></figure>
+              <figure><div class="phone"><img src="/assets/sf/e-payments.jpg" alt="Payments received by restaurant" width="192" height="426" loading="lazy"></div><figcaption>Payments received</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="gallery">
+            <div class="gallery__head"><h3>Manager's portal</h3><p>For owners and branch managers: equipment health, value and orders.</p></div>
+            <figure class="browser browser--full solo rv"><img src="/assets/sf/owner-dashboard.jpg" alt="Manager's dashboard: critical equipment alert, total equipment value $53,190, average health 79.4%, 445 orders this month, monthly order trends and equipment status distribution" width="716" height="815" loading="lazy"></figure>
+          </div>
+
+          <div class="gallery">
+            <div class="gallery__head"><h3>Super admin console</h3><p>The client's view of the whole platform.</p></div>
+            <figure class="browser browser--full solo rv"><img src="/assets/sf/admin-overview.jpg" alt="Platform overview with revenue, jobs, chains and engineers" width="804" height="769" loading="lazy"></figure>
+            <div class="duo">
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/sf/admin-chains.jpg" alt="Restaurant chains table by tier, status and spend" width="804" height="522" loading="lazy"></div><figcaption>Restaurant chains by tier and spend</figcaption></figure>
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/sf/admin-branch.jpg" alt="Branch detail with ongoing critical job, equipment health and all jobs" width="804" height="522" loading="lazy"></div><figcaption>One branch: live job, health, spend, resolution time</figcaption></figure>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============ OUTCOME ============ -->
+        <section class="cs" id="sf-outcome" aria-labelledby="sf-outcome-h">
+          <p class="kicker"><b>09</b>Outcome</p>
+          <h2 id="sf-outcome-h">Where it landed, and how we'll know it works</h2>
+          <div class="prose">
+            <p>In two weeks the client got an end-to-end clickable prototype across all four surfaces, a set of research insights, design system components and the sticker sheet. Managers can now see live repair jobs, equipment health and revenue across several restaurants in one tool. Staff, engineers and managers all have a clear part in every job. And a messy, unorganised process now has one place where everyone can see what's happening.</p>
+          </div>
+
+          <div class="honest rv">
+            <b>Being straight about this</b>
+            <p>This hasn't been tested with real kitchen staff or engineers yet. Feedback so far has come through the client, so I'm not going to put made-up numbers on it. Below is what we agreed success would look like, and how I'd measure each one once it's in people's hands.</p>
+          </div>
+
+          <ul class="metrics rv">
+            <li><b>Staff can place a request and engineers finish on time</b><span>Time from request to engineer assigned, and the share of jobs closed within the expected time</span></li>
+            <li><b>Restaurants save money by watching equipment health</b><span>Downtime hours per branch, repeat breakdowns of the same machine within 30 days, and spend per machine compared with its current value</span></li>
+            <li><b>Managers keep track of everything from the dashboards</b><span>Weekly active managers, and how often a critical alert is acted on within a day</span></li>
+            <li><b>Engineers get steady, fair work</b><span>Acceptance rate, jobs per engineer per week, and how many days it takes them to get paid</span></li>
+          </ul>
+        </section>
+
+        <!-- ============ REFLECTION ============ -->
+        <section class="cs" id="sf-reflection" aria-labelledby="sf-reflection-h">
+          <p class="kicker"><b>10</b>Reflection</p>
+          <h2 id="sf-reflection-h">Not everything went to plan</h2>
+          <ol class="lessons rv">
+            <li><div><h3>The scope kept moving</h3><p>The client added features and requirements as we went, and some of them overturned assumptions we had already designed around. Next time I'd write a one-page v1 scope on day two and get it signed off, so new ideas go into v2 and don't reopen finished flows.</p></div></li>
+            <li><div><h3>My research was mostly secondhand</h3><p>Client interviews and desk research got the framing right, but I never stood in a kitchen when something broke. Before building the matching flow for real, I'd spend a shift with an engineer and visit a few kitchens to check that photo-first reporting and choosing your own engineer work in practice.</p></div></li>
+            <li><div><h3>"Equipment health" needs a definition</h3><p>The dashboard says 79.4% average health. Before launch I'd work with the client to define exactly what goes into that number, like age, repair count and downtime, and test whether owners trust it enough to decide to replace a machine.</p></div></li>
+          </ol>
+
+          <div class="cta-row">
+            <a class="btn btn--lg btn--cta" href="https://www.figma.com/proto/CdSqBwVrtTrGfykZgJQuNh/Project-Service-Forge?node-id=534-4497&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=16%3A2&amp;starting-point-node-id=86%3A177" target="_blank" rel="noopener">Click through the prototype<span class="arr" aria-hidden="true">↗</span><span class="sr" style="position:absolute;left:-9999px">(opens in a new tab)</span></a>
+            <a class="btn btn--ghost" href="/#contact">Talk to me about a project</a>
+          </div>
         </section>
       </div>
     </div>
@@ -131,5 +423,13 @@
   </footer>
 </div>
 <script src="/assets/case.js" defer></script>
+<script>
+(function(){
+  var els=document.querySelectorAll('.v2 .rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>

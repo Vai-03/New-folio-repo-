@@ -37,3 +37,7 @@ Each project page is one file in the `work/` folder. Edit it on GitHub and Verce
 **Adding an image:** upload it to the `assets/` folder (Add file → Upload files), then copy an existing `<figure class="hero-shot ...">` block and change the `src="/assets/your-image.jpg"` and the `alt="..."` description.
 
 If something looks broken after a change, open the file's **History** on GitHub and revert the last commit.
+
+## Service Forge (new long-form layout)
+
+`work/service-forge.html` uses the new layout (`assets/case-v2.css`). Screens live in `assets/sf/`. Each section starts with `<section class="cs" id="sf-...">`; search for the heading text to find what you want to change. To swap a screenshot, upload a new image to `assets/sf/` with the same file name.
