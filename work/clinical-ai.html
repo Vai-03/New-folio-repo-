@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clinical AI, with a human exit — Vaishnavi Vidwans</title>
-<meta name="description" content="A clinical assistant that drafts intake notes, exposes uncertainty, cites sources, and never buries the human handoff.">
-<meta property="og:title" content="Clinical AI, with a human exit — Vaishnavi Vidwans">
-<meta property="og:description" content="A clinical assistant that drafts intake notes, exposes uncertainty, cites sources, and never buries the human handoff.">
-<meta property="og:type" content="website">
+<title>MDT Clinical AI Assistant for Psych UK — Vaishnavi Vidwans</title>
+<meta name="description" content="A clinician-facing AI workspace for a UK mental health clinic: triage the caseload, read a patient's scores as trends, and ask an AI about the record without it ever making the decision.">
+<meta property="og:title" content="MDT Clinical AI Assistant — Vaishnavi Vidwans">
+<meta property="og:description" content="Designing AI that helps psychiatrists prepare, decide and document, while the clinician stays in charge.">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://vaishnavi-folio-psi.vercel.app/work/clinical-ai">
 <meta property="og:image" content="https://vaishnavi-folio-psi.vercel.app/assets/cover-clinical-ai.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -15,10 +15,16 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Playfair+Display:ital,wght@1,500..800&amp;family=Geist+Mono:wght@400..600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,300..800&amp;family=Playfair+Display:ital,wght@1,500..800&amp;family=Geist+Mono:wght@400..600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/case.css">
+<link rel="stylesheet" href="/assets/case-v2.css">
+<style>
+  .v2.pu { --sf: #2f6f68; --sf-soft: #dcece8;
+    --stage: radial-gradient(120% 90% at 85% 0%, #c9dcf3 0%, transparent 60%), radial-gradient(90% 80% at 0% 100%, #cfe7df 0%, transparent 55%), #e4ecf4; }
+  .v2.pu .timeline div:nth-child(3) { border-color: #a9cfc7; }
+</style>
 </head>
-<body>
+<body class="v2 pu">
 <a class="skip" href="#main">Skip to content</a>
 <div class="progress" aria-hidden="true"></div>
 
@@ -36,70 +42,302 @@
 </div>
 
 <main id="main">
-  <section class="case-hero">
+  <section class="hero2">
     <div class="wrap">
       <a class="back" href="/#work">← All work</a>
-      <p class="eyebrow">Psych UK · Healthcare</p>
-      <h1>Clinical AI, with a human exit</h1>
-      <p class="tagline">A clinical assistant that drafts intake notes, exposes uncertainty, cites sources, and never buries the human handoff.</p>
-      <ul class="pills"><li>Clinical AI</li><li>Conversation design</li><li>Safety</li></ul>
-      <p class="hero-cta"><a class="btn btn--lg btn--cta" href="https://www.figma.com/proto/FSnVj7XMJEiHjPonMvpbTK/Psych-UK-Clinical-chatbot?node-id=151-137&amp;t=DtY8X72Q4dz5zzmS-1&amp;scaling=contain&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=151%3A137" target="_blank" rel="noopener">Open the Figma project<span class="arr" aria-hidden="true">↗</span><span class="sr" style="position:absolute;left:-9999px">(opens in a new tab)</span></a></p>
-      <figure class="hero-shot"><img src="/assets/cover-clinical-ai.jpg" alt="Clinician dashboard with a patient session list and an AI assistant prompt, shown in a browser window" width="1600" height="1200" fetchpriority="high"></figure>
+      <p class="eyebrow">Psych UK · Mental health · AI in healthcare</p>
+      <h1>An AI that answers to the psychiatrist</h1>
+      <p class="tagline">A clinical workspace for psychiatrists treating trauma, PTSD, anxiety and depression. It surfaces who needs attention, turns test scores into trends, and lets the clinician question a patient's record in plain English. The AI suggests. The doctor decides.</p>
+
+      <dl class="meta">
+        <div><dt>My role</dt><dd>Product designer: research, conversation model, UI, prototype, deck</dd></div>
+        <div><dt>Users</dt><dd>Psychiatrists and the multidisciplinary team (MDT)</dd></div>
+        <div><dt>Platform</dt><dd>Desktop web app with an embedded AI agent</dd></div>
+        <div><dt>Domain</dt><dd>Outpatient mental health, UK</dd></div>
+        <div><dt>Tools</dt><dd>Figma, Claude</dd></div>
+      </dl>
+
+      <div class="stage rv" aria-label="The clinical workspace">
+        <figure class="browser browser--back"><img src="/assets/pu/ai-answer.jpg" alt="AI consultation view: patient record on the left, a clinician's question and the AI's sourced answer in the middle, history summary and report checklist on the right" width="757" height="491" fetchpriority="high"></figure>
+        <figure class="browser browser--front"><img src="/assets/pu/patient-trends.jpg" alt="Patient overview with PHQ-9, GAD-7 and WEMWBS score trends" width="757" height="492"></figure>
+      </div>
     </div>
   </section>
 
   <div class="wrap">
     <div class="case-body">
-      <nav class="toc" aria-label="On this page"><ul>
-        <li><a href="#clinical-ai-overview" data-jump="clinical-ai-overview">Overview</a></li>
-        <li><a href="#clinical-ai-research" data-jump="clinical-ai-research">Research insights</a></li>
-        <li><a href="#clinical-ai-personas" data-jump="clinical-ai-personas">Personas</a></li>
-        <li><a href="#clinical-ai-journey" data-jump="clinical-ai-journey">User journey</a></li>
-        <li><a href="#clinical-ai-approach" data-jump="clinical-ai-approach">Approach</a></li>
-        <li><a href="#clinical-ai-solution" data-jump="clinical-ai-solution">The solution</a></li>
-      </ul></nav>
+      <nav class="toc" aria-label="On this page">
+        <span class="toc__k">On this page</span>
+        <ul>
+          <li><a href="#pu-summary" data-jump="pu-summary">In short</a></li>
+          <li><a href="#pu-context" data-jump="pu-context">The clinic</a></li>
+          <li><a href="#pu-problem" data-jump="pu-problem">The problem</a></li>
+          <li><a href="#pu-research" data-jump="pu-research">Research</a></li>
+          <li><a href="#pu-people" data-jump="pu-people">Who it's for</a></li>
+          <li><a href="#pu-goals" data-jump="pu-goals">Goals</a></li>
+          <li><a href="#pu-principles" data-jump="pu-principles">Rules for the AI</a></li>
+          <li><a href="#pu-flow" data-jump="pu-flow">The flow</a></li>
+          <li><a href="#pu-decisions" data-jump="pu-decisions">Key decisions</a></li>
+          <li><a href="#pu-design" data-jump="pu-design">The product</a></li>
+          <li><a href="#pu-outcome" data-jump="pu-outcome">Outcome</a></li>
+          <li><a href="#pu-reflection" data-jump="pu-reflection">Reflection</a></li>
+        </ul>
+      </nav>
+
       <div>
-        <section class="cs" id="clinical-ai-overview" aria-labelledby="clinical-ai-overview-h">
-          <span class="cs__no">01 / 06</span>
-          <h2 id="clinical-ai-overview-h">Project overview</h2>
-          <p class="lead">Generic chat can make a model look more certain than it is. This interaction model treats confidence, sources, “needs review,” and escalation as part of the interface—not policy copy.</p>
-          <div class="pair">
-            <div><h3>Objective</h3><p>Make confidence, sources, “needs review,” and escalation part of the interface, so the assistant never looks more certain than it is.</p></div>
-            <div><h3>Problem statement</h3><p>Generic chat can make a model look more certain than it is, and policy copy alone does not keep the human in reach.</p></div>
-            <div><h3>My role</h3><p>Conversation model, safety and handoff patterns, high-fidelity prototype, and stakeholder deck.</p></div>
-            <div><h3>Project focus</h3><p>Clinical AI · Conversation design · Safety</p></div>
+        <section class="cs" id="pu-summary" aria-labelledby="pu-summary-h">
+          <p class="kicker"><b>00</b>In short</p>
+          <h2 id="pu-summary-h">Less time searching records, more time with patients</h2>
+          <div class="tldr rv" style="margin-top:32px">
+            <div><small>The problem</small><p>Psychiatrists juggle large caseloads, and each patient's story is spread across years of notes, test scores, prescriptions and team input. Getting ready for one consultation means digging through all of it.</p></div>
+            <div><small>What I did</small><p>Designed a clinician workspace: a triaged patient list, a patient overview built around score trends, and an AI assistant that answers questions about the record and drafts the next steps.</p></div>
+            <div><small>The stance</small><p>The AI is a second pair of eyes, not a replacement. It shows where each answer comes from, flags what's missing, and nothing becomes part of the record until a clinician signs it off.</p></div>
           </div>
         </section>
-        <section class="cs" id="clinical-ai-research" aria-labelledby="clinical-ai-research-h">
-          <span class="cs__no">02 / 06</span>
-          <h2 id="clinical-ai-research-h">User research insights</h2>
-          <div class="callout"><strong>Project signal</strong><p>The project framing treats uncertainty and the human handoff as interface, not as policy copy.</p></div>
+
+        <section class="cs" id="pu-context" aria-labelledby="pu-context-h">
+          <p class="kicker"><b>01</b>The clinic</p>
+          <h2 id="pu-context-h">A specialist clinic, not a general hospital</h2>
+          <div class="prose">
+            <p>Psych UK only treats mental health conditions, mainly trauma, PTSD, anxiety disorders and depression. That changes what the software has to do. In a general hospital, a lab result usually means something on its own. In psychiatry, a single number means very little. What matters is the direction: a <strong>PHQ-9</strong> depression score going up over three sessions, a <strong>GAD-7</strong> anxiety score that won't come down, and how both line up with changes in medication.</p>
+            <p>Care is also a team effort. A consultant psychiatrist works with nurses, community psychiatric nurses and pharmacists in a multidisciplinary team (MDT). Treatment decisions are often made together, so the tool had to support that teamwork, not just one doctor and one screen.</p>
+          </div>
         </section>
-        <section class="cs" id="clinical-ai-personas" aria-labelledby="clinical-ai-personas-h">
-          <span class="cs__no">03 / 06</span>
-          <h2 id="clinical-ai-personas-h">Key user personas</h2>
-          <div class="personas"><div class="persona"><span class="no">Persona 01</span><h3>Clinician</h3><p>Review drafted intake notes and decide what to trust.</p></div><div class="persona"><span class="no">Persona 02</span><h3>Patient</h3><p>Have their session recorded accurately and handled with care.</p></div><div class="persona"><span class="no">Persona 03</span><h3>Human reviewer</h3><p>Pick up escalations without losing context.</p></div></div>
-        </section>
-        <section class="cs" id="clinical-ai-journey" aria-labelledby="clinical-ai-journey-h">
-          <span class="cs__no">04 / 06</span>
-          <h2 id="clinical-ai-journey-h">User journey</h2>
-          <ol class="journey"><li><span class="no">01</span><h3>Session</h3><p>A clinician opens a patient session.</p></li><li><span class="no">02</span><h3>Draft</h3><p>The assistant drafts an intake note.</p></li><li><span class="no">03</span><h3>Check</h3><p>Uncertainty, sources and “needs review” are visible.</p></li><li><span class="no">04</span><h3>Handoff</h3><p>Escalation to a human is one tap away.</p></li></ol>
-        </section>
-        <section class="cs" id="clinical-ai-approach" aria-labelledby="clinical-ai-approach-h">
-          <span class="cs__no">05 / 06</span>
-          <h2 id="clinical-ai-approach-h">My approach to problem solving</h2>
-          <ol class="approach">
-            <li><span class="no">01</span><div><h3>Frame the real problem</h3><p>Turn stakeholder noise and user friction into one shared product question.</p></div></li>
-            <li><span class="no">02</span><div><h3>Design the decision surface</h3><p>Make the next useful action obvious, even when the system underneath is not.</p></div></li>
-            <li><span class="no">03</span><div><h3>Bring the system with you</h3><p>Carry patterns and principles beyond a single screen.</p></div></li>
-            <li><span class="no">04</span><div><h3>Leave evidence behind</h3><p>Use research signals and usability findings rather than invented numbers.</p></div></li>
+
+        <section class="cs" id="pu-problem" aria-labelledby="pu-problem-h">
+          <p class="kicker"><b>02</b>The problem</p>
+          <h2 id="pu-problem-h">Clinicians spend their time searching, not thinking</h2>
+          <div class="prose">
+            <p>Most clinicians today struggle to manage their patient workloads. Before each appointment, a psychiatrist has to rebuild the patient's story from scratch: what they were diagnosed with and when, which medications they've tried and how they reacted, what the last scores were, and what the rest of the team noted. Much of a short appointment can go on that before any clinical thinking starts.</p>
+          </div>
+          <ol class="pains rv">
+            <li><div><b>History is scattered</b><span>Referrals, intake summaries, session notes and prescriptions all live in different places.</span></div></li>
+            <li><div><b>Scores without context</b><span>A PHQ-9 of 19 means something different if it was 12 a month ago.</span></div></li>
+            <li><div><b>Gaps get found late</b><span>A missing risk assessment or physical health check often comes up only when someone is about to change a treatment plan.</span></div></li>
+            <li><div><b>The team works out of sync</b><span>Sharing findings with nurses and pharmacists happens by email and in meetings, not inside the patient's record.</span></div></li>
           </ol>
+          <blockquote class="pull rv">
+            <p>"Can you give me a summary of their previous response to SSRIs? I want to see if we missed a paradoxical reaction."</p>
+            <cite>The kind of question a psychiatrist asks before deciding on medication. Today, answering it means reading years of notes.</cite>
+          </blockquote>
         </section>
-        <section class="cs" id="clinical-ai-solution" aria-labelledby="clinical-ai-solution-h">
-          <span class="cs__no">06 / 06</span>
-          <h2 id="clinical-ai-solution-h">The solution</h2>
-          <figure class="hero-shot solution__shot"><img src="/assets/cover-clinical-ai.jpg" alt="Clinician dashboard with a patient session list and an AI assistant prompt, shown in a browser window" width="1600" height="1200" loading="lazy"></figure>
-          <a class="btn btn--lg btn--cta" href="https://www.figma.com/proto/FSnVj7XMJEiHjPonMvpbTK/Psych-UK-Clinical-chatbot?node-id=151-137&amp;t=DtY8X72Q4dz5zzmS-1&amp;scaling=contain&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=151%3A137" target="_blank" rel="noopener">Open the Figma project<span class="arr" aria-hidden="true">↗</span><span class="sr" style="position:absolute;left:-9999px">(opens in a new tab)</span></a>
+
+        <section class="cs" id="pu-research" aria-labelledby="pu-research-h">
+          <p class="kicker"><b>03</b>Research</p>
+          <h2 id="pu-research-h">A fast-growing market with a gap in it</h2>
+          <div class="prose">
+            <p>I started by looking at the market and at what already exists. AI in mental health is growing quickly: the deck I put together for stakeholders cites forecasts of AI-powered mental health growing from around $767M in 2026 to $7.8B by 2034. Healthcare providers and payers make up the biggest group of buyers. In the UK, long NHS waiting lists create extra demand for private psychiatry.</p>
+            <p>The competitive scan was the turning point. Wysa, Woebot, Youper, Earkick, Ash, Therabot and Limbic are almost all <strong>patient-facing</strong>: chat companions, CBT exercises, mood tracking. Very little is built for the <strong>psychiatrist</strong> sitting with a complex caseload and a team to coordinate. That's the gap this product goes after.</p>
+          </div>
+          <div class="grid grid--3 rv">
+            <div class="card"><span class="tag">Insight 01</span><h3>Trust is the product</h3><p>Regulators are looking more closely at AI in healthcare. A clinical AI that can't show its sources won't be used, however accurate it is. How it handles safety and escalation matters as much as the medical results.</p></div>
+            <div class="card"><span class="tag">Insight 02</span><h3>Trends beat numbers</h3><p>Psychiatrists think in trajectories. Any score shown on its own, without where it's heading, makes them go and look up the history anyway.</p></div>
+            <div class="card"><span class="tag">Insight 03</span><h3>The team is the unit of care</h3><p>Decisions are often made by the MDT. An assistant that only talks to one doctor misses where the real coordination work happens.</p></div>
+          </div>
+        </section>
+
+        <section class="cs" id="pu-people" aria-labelledby="pu-people-h">
+          <p class="kicker"><b>04</b>Who it's for</p>
+          <h2 id="pu-people-h">Built for the people around the patient</h2>
+          <div class="prose"><p>The patient never logs in. But every decision here affects them, so I kept them in mind on every screen as the person who'd be hurt by a confident wrong answer.</p></div>
+          <div class="grid grid--2 rv">
+            <article class="persona2 persona2--primary">
+              <div class="who"><span class="av" style="background:#2f6f68">CP</span><div><h3>Consultant psychiatrist</h3><p class="role">Leads diagnosis and prescribing for a large caseload</p></div></div>
+              <dl>
+                <dt>Needs to</dt><dd>Walk into a consultation already knowing the patient's story, see what's changed, and decide on medication or therapy with confidence.</dd>
+                <dt>Gets in the way</dt><dd>Reading old notes to answer one question. Tools that sound sure of themselves but can't show where an answer came from.</dd>
+                <dt>Success looks like</dt><dd>One screen and one question to get up to speed. Every AI claim can be traced to a source.</dd>
+              </dl>
+              <p class="surface">→ Patient overview, AI consultation</p>
+            </article>
+            <article class="persona2">
+              <div class="who"><span class="av" style="background:#1f2a6b">MT</span><div><h3>MDT member</h3><p class="role">Lead nurse, community psychiatric nurse or pharmacist</p></div></div>
+              <dl>
+                <dt>Needs to</dt><dd>See the findings shared with them, add context, and flag risks like side effects or a check that hasn't been done.</dd>
+                <dt>Gets in the way</dt><dd>Hearing about decisions after they're made. Duplicate documentation.</dd>
+                <dt>Success looks like</dt><dd>Being invited into the patient's record at the right moment, with the AI's summary already there.</dd>
+              </dl>
+              <p class="surface">→ Team MDT, shared insights</p>
+            </article>
+            <article class="persona2">
+              <div class="who"><span class="av" style="background:#7a2468">CL</span><div><h3>Clinical lead / admin</h3><p class="role">Runs the service and its compliance</p></div></div>
+              <dl>
+                <dt>Needs to</dt><dd>Control who can see which patient data, and know that documentation is complete.</dd>
+                <dt>Gets in the way</dt><dd>Access granted ad hoc. Incomplete records found during audits.</dd>
+                <dt>Success looks like</dt><dd>Clear access levels for each role, and gaps flagged before they become incidents.</dd>
+              </dl>
+              <p class="surface">→ Settings and access control</p>
+            </article>
+            <article class="persona2">
+              <div class="who"><span class="av" style="background:#8a6a00">PT</span><div><h3>The patient</h3><p class="role">Indirect stakeholder: never uses the tool</p></div></div>
+              <dl>
+                <dt>Needs</dt><dd>To be understood fully, without repeating their history at every appointment, and treated on evidence, not on a model's guess.</dd>
+                <dt>At risk from</dt><dd>A confident wrong summary, or a missed reaction to a past medication.</dd>
+                <dt>Success looks like</dt><dd>Better-prepared clinicians and fewer things missed.</dd>
+              </dl>
+              <p class="surface">→ Shapes every safety decision</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="cs" id="pu-goals" aria-labelledby="pu-goals-h">
+          <p class="kicker"><b>05</b>Goals</p>
+          <h2 id="pu-goals-h">What success had to mean</h2>
+          <div class="grid grid--3 rv">
+            <div class="card"><span class="tag">Business goals</span><h3>For the clinic</h3><ul><li>Clinicians can see more patients without cutting quality</li><li>Complete, audit-ready documentation</li><li>Stand out in a fast-growing, closely watched market</li></ul></div>
+            <div class="card"><span class="tag">User goals</span><h3>For clinicians</h3><ul><li>Get up to speed on a patient in minutes</li><li>Spot what's changed and what's risky</li><li>Decide on medication and therapy with the evidence in view</li></ul></div>
+            <div class="card"><span class="tag">Design goals</span><h3>For me</h3><ul><li>The AI never looks more certain than it is</li><li>Show the source behind every answer</li><li>A human sign-off before anything reaches the record</li></ul></div>
+          </div>
+          <ul class="hmw rv">
+            <li>How might we help a <em>psychiatrist</em> understand a patient's whole history before the consultation starts?</li>
+            <li>How might we let clinicians <em>question the record</em> in plain English and still trust what comes back?</li>
+            <li>How might we bring the <em>MDT</em> into the decision without adding another meeting?</li>
+          </ul>
+        </section>
+
+        <section class="cs" id="pu-principles" aria-labelledby="pu-principles-h">
+          <p class="kicker"><b>06</b>Rules for the AI</p>
+          <h2 id="pu-principles-h">Four rules I designed the AI around</h2>
+          <div class="prose"><p>Before I designed a single chat bubble, I wrote down how the assistant is allowed to behave. Every screen was checked against these.</p></div>
+          <div class="grid grid--2 rv">
+            <div class="card"><span class="tag">Rule 01</span><h3>Suggest, never decide</h3><p>The AI uses words like "observation", "suggests" and "for MDT review". Medication changes come with a "Review due" status, never "Change now". Every report has a clinician sign-off step.</p></div>
+            <div class="card"><span class="tag">Rule 02</span><h3>Show your working</h3><p>Answers come labelled with the clinical protocol they were checked against, and link to sources ("View clinical titration sources"). "Compare NICE guidelines" is one tap away.</p></div>
+            <div class="card"><span class="tag">Rule 03</span><h3>Speak up about gaps</h3><p>If documentation is missing, the AI says so before helping with a treatment change: a risk assessment that's overdue, a physical health check that isn't done, a missing mental capacity assessment.</p></div>
+            <div class="card"><span class="tag">Rule 04</span><h3>Stay inside the record</h3><p>The assistant lives inside the patient's file. The record stays visible on both sides of the conversation, so the clinician can check every answer against the source without switching screens.</p></div>
+          </div>
+        </section>
+
+        <section class="cs" id="pu-flow" aria-labelledby="pu-flow-h">
+          <p class="kicker"><b>07</b>The flow</p>
+          <h2 id="pu-flow-h">From caseload to a signed-off decision</h2>
+          <div class="lanes rv" role="region" aria-label="Clinician workflow" tabindex="0">
+            <table>
+              <thead><tr><th scope="col"></th><th scope="col">1 · Triage</th><th scope="col">2 · Overview</th><th scope="col">3 · Ask</th><th scope="col">4 · Check</th><th scope="col">5 · Share</th><th scope="col">6 · Sign off</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Clinician<small>does</small></th><td><span>Scans the caseload by risk and pending reviews</span></td><td><span>Opens a patient and reads the score trends</span></td><td><span class="hot">Asks the record a question</span></td><td><span>Reviews alerts and sources</span></td><td><span>Invites the MDT</span></td><td><span class="hot">Finalises the report</span></td></tr>
+                <tr><th scope="row">AI<small>does</small></th><td><span>Summarises the caseload on request</span></td><td><span>Highlights the contributing factors</span></td><td><span>Answers, citing the protocol it checked</span></td><td><span>Flags missing documents</span></td><td><span>Drafts shareable insights</span></td><td><span>Drafts the report, never signs it</span></td></tr>
+                <tr><th scope="row">Team<small>does</small></th><td></td><td></td><td></td><td><span>A colleague picks up the alert</span></td><td><span>Adds context, flags side effects</span></td><td><span>MDT sign-off</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="cap">The highlighted cells are where the clinician's judgement is required. The AI can prepare everything around them, but it can't skip them.</p>
+        </section>
+
+        <section class="cs" id="pu-decisions" aria-labelledby="pu-decisions-h">
+          <p class="kicker"><b>08</b>Key decisions</p>
+          <h2 id="pu-decisions-h">The calls that shaped the product</h2>
+
+          <div class="decision rv">
+            <div>
+              <span class="decision__n">Decision 01</span>
+              <h3>Triage first, browse second</h3>
+              <p>The home screen answers one question: who needs me today? Four counts come first (my patients, pending reviews, incomplete documents, MDT discussions). Below them is a patient list with a risk chip and a documentation progress bar for each patient. Tabs for Needs review and MDT pending, plus a "show critical cases only" toggle, let a clinician cut a caseload of 284 down to what matters this morning.</p>
+              <div class="tradeoff"><b>Trade-off</b>A dense table is less friendly than cards, so I designed both. The table is for scanning a whole caseload. Patient cards, with PHQ-9 and GAD-7 visible on each one, are for clinicians who work through their list one patient at a time.</div>
+            </div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/pu/patient-cards.jpg" alt="Patient cards with diagnosis tags and PHQ-9 and GAD-7 scores, with a critical-cases-only toggle" width="756" height="473" loading="lazy"></figure></div>
+          </div>
+
+          <div class="decision decision--flip rv">
+            <div>
+              <span class="decision__n">Decision 02</span>
+              <h3>Show scores as trends, not just numbers</h3>
+              <p>Each score on the patient overview is a small trend line with a plain-English label: PHQ-9 <strong>19, moderate to severe and rising</strong>; GAD-7 <strong>14, moderate and stable</strong>; wellbeing (WEMWBS) <strong>31, low and falling</strong>. Next to them sit the contributing factors (sleep, medication adherence) and the current prescription with its adherence rate. One glance tells the clinician which way things are heading and a likely reason why.</p>
+              <div class="tradeoff"><b>Trade-off</b>Labels like "rising" are an interpretation, and interpretations can be wrong. I kept the raw number big and the label small, so the label reads as a helpful note, not a diagnosis.</div>
+            </div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/pu/patient-trends.jpg" alt="Patient overview: PHQ-9, GAD-7 and WEMWBS trend lines, contributing factors and medication adherence" width="757" height="492" loading="lazy"></figure></div>
+          </div>
+
+          <div class="decision rv">
+            <div>
+              <span class="decision__n">Decision 03</span>
+              <h3>Put the AI inside the patient's record</h3>
+              <p>I didn't want a chatbot in a corner of the screen, so the AI consultation uses three columns. On the left is the record: diagnosis codes, current medication, last session, PHQ-9 and the care team. In the middle is the conversation. On the right is the history summary, how confident the diagnosis is, and a report checklist. The clinician never has to remember what the record said, because it's always on screen. Quick prompts ("Summary of conditions", "Generate treatment insights", "Compare NICE guidelines") show what the assistant can do without making anyone guess.</p>
+              <div class="tradeoff"><b>Trade-off</b>Three columns are dense on a laptop. I gave the chat less width instead of hiding the record, because checking answers against the record is the whole point.</div>
+            </div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/pu/ai-followup.jpg" alt="AI consultation: clinician asks about past SSRI response, the AI answers with a diagnostic overlap and a verified-protocol label" width="757" height="491" loading="lazy"></figure></div>
+          </div>
+
+          <div class="decision decision--flip rv">
+            <div>
+              <span class="decision__n">Decision 04</span>
+              <h3>Let the AI say "not yet"</h3>
+              <p>The most important screen is the one where the AI stops the clinician. Before helping with a change to the treatment plan, it checks the record and lists what's missing, ranked by urgency: an overdue risk assessment, a physical health check that isn't done, a missing mental capacity assessment. It also notes when a colleague is already working on one of them, so two people don't chase the same task.</p>
+              <div class="tradeoff"><b>Trade-off</b>Blocking slows people down, and slowed-down clinicians look for workarounds. So I designed it as a clear warning that has to be acknowledged, not a hard stop.</div>
+            </div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/pu/mdt-alerts.jpg" alt="Alerts tab: documentation incomplete, with risk assessment urgent, physical health check missing and mental capacity assessment required" width="757" height="492" loading="lazy"></figure></div>
+          </div>
+
+          <div class="decision rv">
+            <div>
+              <span class="decision__n">Decision 05</span>
+              <h3>Make the team part of the record</h3>
+              <p>Every patient view shows who's on the care team (lead clinician, community psychiatric nurse, pharmacist) with "Invite clinician" right there. AI findings can be shared with the MDT in one step, and side-effect monitoring and clinical notes sit next to the current medication, so a pharmacist sees the full picture when they're invited in. Access levels for each role are set centrally in Settings.</p>
+              <div class="tradeoff"><b>Trade-off</b>Easy sharing and patient privacy pull in opposite directions. The rule I designed for: sharing stays within the role permissions an admin has set, so inviting someone never gives them more access than their role allows.</div>
+            </div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/pu/clinical-insights.jpg" alt="Clinical insights: AI dosage observation, risk profile, episode tracking chart, prescription history, active treatment and invited team members" width="757" height="720" loading="lazy"></figure></div>
+          </div>
+        </section>
+
+        <section class="cs" id="pu-design" aria-labelledby="pu-design-h">
+          <p class="kicker"><b>09</b>The product</p>
+          <h2 id="pu-design-h">The workspace, screen by screen</h2>
+
+          <div class="gallery">
+            <div class="gallery__head"><h3>Caseload and triage</h3><p>Ask about the whole caseload from the patient list.</p></div>
+            <div class="duo">
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/pu/patients-chat.jpg" alt="Patient and session list with risk chips and the AI prompt bar" width="757" height="491" loading="lazy"></div><figcaption>Patient list with the AI agent ready to answer</figcaption></figure>
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/pu/filters.jpg" alt="Filters panel with clinician stats and high-level filters" width="757" height="491" loading="lazy"></div><figcaption>Filters by last seen, risk level and condition</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="gallery">
+            <div class="gallery__head"><h3>The AI consultation</h3><p>From the first summary to a follow-up question.</p></div>
+            <div class="duo">
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/pu/ai-consult.jpg" alt="AI consultation opening with a synthesised intake summary and preliminary observation" width="757" height="491" loading="lazy"></div><figcaption>The assistant opens with a summary of the intake</figcaption></figure>
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/pu/ai-answer.jpg" alt="AI answer to a question about SSRI response" width="757" height="491" loading="lazy"></div><figcaption>Answers are checked against a clinical protocol</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="gallery">
+            <div class="gallery__head"><h3>Team and control</h3><p>Bringing in the MDT, safely.</p></div>
+            <div class="duo">
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/pu/invite.jpg" alt="Invite your team modal with a share link" width="757" height="491" loading="lazy"></div><figcaption>Invite the MDT into a patient's insights</figcaption></figure>
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/pu/settings.jpg" alt="Settings and access control table with roles and access levels" width="757" height="490" loading="lazy"></div><figcaption>Access levels for each role</figcaption></figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="cs" id="pu-outcome" aria-labelledby="pu-outcome-h">
+          <p class="kicker"><b>10</b>Outcome</p>
+          <h2 id="pu-outcome-h">What I delivered, and how I'd judge it</h2>
+          <div class="prose">
+            <p>I delivered a high-fidelity prototype of the full clinician workspace (triage, patient overview, AI consultation, alerts, team sharing and access control), along with the conversation model behind the assistant and a stakeholder deck covering the market, the competition and the case for a clinician-facing product.</p>
+          </div>
+          <div class="honest rv">
+            <b>Being straight about this</b>
+            <p>A clinical AI shouldn't be judged by how polished it looks. I don't have usage data from clinicians yet, so I won't claim results. Here's what I'd measure before calling it a success, with safety measured alongside speed.</p>
+          </div>
+          <ul class="metrics rv">
+            <li><b>Faster preparation</b><span>Time from opening a patient to starting the consultation, compared with the current process</span></li>
+            <li><b>Answers people can trust</b><span>Share of AI answers that link to a source, and how often clinicians open those sources</span></li>
+            <li><b>The clinician stays in charge</b><span>How many AI suggestions are accepted, edited or rejected. A 100% acceptance rate would worry me as much as 0%</span></li>
+            <li><b>Better records</b><span>Documentation completeness before MDT meetings, and how many gaps the AI flags before a treatment change</span></li>
+            <li><b>Safety</b><span>Reported cases where an AI summary was wrong, how serious they were, and how fast they were caught</span></li>
+          </ul>
+        </section>
+
+        <section class="cs" id="pu-reflection" aria-labelledby="pu-reflection-h">
+          <p class="kicker"><b>11</b>Reflection</p>
+          <h2 id="pu-reflection-h">What designing for clinicians taught me</h2>
+          <ol class="lessons rv">
+            <li><div><h3>Sample data deserves real care</h3><p>In healthcare, a wrong pronoun or the wrong patient ID in a mock-up isn't a small slip. It's exactly the kind of error the product exists to prevent. Next time I'd build one realistic, internally consistent synthetic patient and use them on every screen.</p></div></li>
+            <li><div><h3>I'd test with psychiatrists earlier</h3><p>Most of my early thinking came from market research and desk research. The questions clinicians actually ask, like the one about SSRI reactions, should come from watching them prepare for real consultations, not from my guesses.</p></div></li>
+            <li><div><h3>Uncertainty needs its own visual language</h3><p>I used labels and protocol tags to show where answers come from. The next step is showing confidence itself, so a guess never looks the same as a fact from the record.</p></div></li>
+          </ol>
+          <div class="cta-row">
+            <a class="btn btn--lg btn--cta" href="https://www.figma.com/proto/FSnVj7XMJEiHjPonMvpbTK/Psych-UK-Clinical-chatbot?node-id=239-55686&amp;scaling=contain&amp;content-scaling=fixed&amp;page-id=0%3A1&amp;starting-point-node-id=151%3A137" target="_blank" rel="noopener">Click through the prototype<span class="arr" aria-hidden="true">↗</span><span class="sr" style="position:absolute;left:-9999px">(opens in a new tab)</span></a>
+            <a class="btn btn--ghost" href="/#contact">Talk to me about a project</a>
+          </div>
         </section>
       </div>
     </div>
@@ -125,11 +363,16 @@
       Get in touch
     </a>
   </section>
-
-  <footer class="site-footer">
-    <span>© 2026 Vaishnavi Vidwans</span>
-  </footer>
+  <footer class="site-footer"><span>© 2026 Vaishnavi Vidwans</span></footer>
 </div>
 <script src="/assets/case.js" defer></script>
+<script>
+(function(){
+  var els=document.querySelectorAll('.v2 .rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>

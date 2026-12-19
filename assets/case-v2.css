@@ -33,8 +33,8 @@
 .v2 .stage {
   position: relative; margin-top: 48px; padding: clamp(28px, 5vw, 64px) clamp(16px, 5vw, 72px) 0;
   border-radius: 22px; overflow: hidden;
-  background: radial-gradient(120% 90% at 85% 0%, #ffd9c9 0%, transparent 60%),
-              radial-gradient(90% 80% at 0% 100%, #f6d3e3 0%, transparent 55%), var(--sf-soft);
+  background: var(--stage, radial-gradient(120% 90% at 85% 0%, #ffd9c9 0%, transparent 60%),
+              radial-gradient(90% 80% at 0% 100%, #f6d3e3 0%, transparent 55%), var(--sf-soft));
 }
 .v2 .stage .browser { width: 82%; }
 .v2 .stage .phone { position: absolute; width: clamp(110px, 17%, 210px); bottom: -6%; }
@@ -202,3 +202,10 @@
   .v2 .rv { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1); }
   .v2 .rv.in { opacity: 1; transform: none; }
 }
+
+/* Stage variant: two browser windows overlapping */
+.v2 .stage .browser--back { width: 78%; }
+.v2 .stage .browser--front { position: absolute; width: 46%; right: 3%; bottom: -4%; border-radius: 12px 12px 0 0; }
+@media (max-width: 700px) { .v2 .stage .browser--back { width: 100%; } .v2 .stage .browser--front { display: none; } }
+.v2 .tldr small, .v2 .kicker, .v2 .hero2 .eyebrow { color: var(--sf); }
+.v2 .chat-q { display: inline-block; margin-top: 10px; padding: 10px 14px; border-radius: 12px 12px 2px 12px; background: var(--console); color: var(--console-fg); font-size: 14.5px; line-height: 1.5; }
