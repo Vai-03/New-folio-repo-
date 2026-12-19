@@ -22,6 +22,7 @@
   .v2.sg { --sf: #6b4fd8; --sf-soft: #ebe5fb;
     --stage: radial-gradient(120% 90% at 85% 0%, #e2d6ff 0%, transparent 60%), radial-gradient(90% 80% at 0% 100%, #f8d4e6 0%, transparent 55%), #eee9fb; }
   .v2.sg .stage { max-height: 640px; }
+  @media (min-width: 900px) { .v2 .decision--text { grid-template-columns: minmax(0, 1fr); max-width: 44rem; } }
   .v2.sg .stage .browser--front { top: 9%; bottom: auto; border-radius: 12px; }
   .v2.sg .tradeoff { background: #efeafc; } .v2.sg .tradeoff b { color: #4a35a8; }
   .v2.sg .timeline div:nth-child(3) { border-color: #cbbcf6; }
@@ -82,7 +83,7 @@
       </dl>
 
       <div class="stage rv" aria-label="Singularis WoW screens">
-        <figure class="browser browser--back"><img src="/assets/sg/wow-intel.jpg" alt="WoW Intelligence: job-market dashboard with sectors, hiring organisations, vacancies, job roles and top hiring sectors" width="625" height="664" fetchpriority="high"></figure>
+        <figure class="browser browser--back"><img src="/assets/sg/wow-intel.jpg" alt="WoW Intelligence: job-market dashboard with sectors, hiring organisations, vacancies, job roles and top hiring sectors" width="972" height="1135" fetchpriority="high"></figure>
         <figure class="browser browser--front"><img src="/assets/sg/aspire-dash.jpg" alt="Aspirations and goals page with the student’s ambition, goals, tasks and progress" width="799" height="1432"></figure>
       </div>
     </div>
@@ -266,14 +267,13 @@
           <p class="kicker"><b>07</b>Key decisions</p>
           <h2 id="sg-decisions-h">The calls that shaped the product</h2>
 
-          <div class="decision rv">
+          <div class="decision decision--text rv">
             <div>
               <span class="decision__n">Decision 01</span>
               <h3>Turn informal learning into credits</h3>
               <p>The most unusual idea in the product was a "bank of credits": a ledger that turns hours of formal and informal learning into indicative credits, which can later be converted into real academic credit. I designed it like a bank statement, because students already know how to read one. It shows total credits, then earned, indicative and converted credits, then formal and non-formal hours, with a single "convert credits" action.</p>
               <div class="tradeoff"><b>Trade-off</b>"Indicative" is a hard idea to explain. Instead of a long explanation, each figure has a tooltip, and the empty state invites students to "start logging your learning" so a new account isn't just a row of zeros.</div>
             </div>
-            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/sg/analytics-empty.jpg" alt="Empty state of the credits bank: no credits yet, with a start learning button, above recommendations and experiences in progress" width="497" height="736" loading="lazy"></figure></div>
           </div>
 
           <div class="decision decision--flip rv">
@@ -283,17 +283,16 @@
               <p>WoW Intelligence opens with six headline numbers (sectors, hiring organisations, vacancies, postings, roles, locations), each with a trend arrow. Below them are the top hiring sectors and career trends by role and by skill. Every card can be clicked into a deeper view, like a sector-by-sector talent landscape filtered by country, so a curious student can keep going while a busy one gets the gist in seconds.</p>
               <div class="tradeoff"><b>Trade-off</b>Six numbers at the top is a lot. Laying them out as three pairs makes them easier to scan, and the charts next to them carry the story.</div>
             </div>
-            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/sg/sectors.jpg" alt="Sector-wise talent landscape: an expandable table of sectors with companies and job roles, filtered to Oman" width="411" height="483" loading="lazy"></figure></div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/sg/sectors.jpg" alt="Sector-wise talent landscape: an expandable table of sectors with companies and job roles, filtered to Oman" width="998" height="770" loading="lazy"></figure></div>
           </div>
 
-          <div class="decision rv">
+          <div class="decision decision--text rv">
             <div>
               <span class="decision__n">Decision 03</span>
               <h3>Every chart ends in an action</h3>
               <p>Dashboards fail when they're just there to look at. In the student analytics, every insight is paired with a next step. Skill gaps link to an assessment. Career alignment links to the jobs dashboard. Learning patterns come with a reminder. Applied jobs show their status and a "follow up" button. The career readiness score sits right above the roles it's matched to.</p>
               <div class="tradeoff"><b>Trade-off</b>More buttons means more visual noise. I kept one main action per card in the brand pink and made everything else a quiet text link.</div>
             </div>
-            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/sg/analytics-career.jpg" alt="Career opportunities with application statuses and follow-up actions, plus progression insights and learning activity analytics" width="581" height="413" loading="lazy"></figure></div>
           </div>
 
           <div class="decision decision--flip rv">
@@ -321,10 +320,6 @@
           <p class="kicker"><b>08</b>The product</p>
           <h2 id="sg-design-h">A few of the modules</h2>
           <div class="gallery">
-            <div class="gallery__head"><h3>Student insights and analytics</h3><p>Skills, credits, experiences and career fit in one view.</p></div>
-            <figure class="browser browser--full solo rv"><img src="/assets/sg/analytics.jpg" alt="Student insights and analytics dashboard" width="581" height="736" loading="lazy"></figure>
-          </div>
-          <div class="gallery">
             <div class="gallery__head"><h3>Assessments, in light and dark</h3><p>The design system supported both themes from the start.</p></div>
             <div class="duo">
               <figure class="rv"><div class="browser browser--full"><img src="/assets/sg/assess-light.jpg" alt="Assessments hub, light theme" width="900" height="1230" loading="lazy"></div><figcaption>Light theme</figcaption></figure>
@@ -335,7 +330,7 @@
             <div class="gallery__head"><h3>Programmes and job-market intelligence</h3><p>Recommendations shaped by the student's own career goal.</p></div>
             <div class="duo">
               <figure class="rv"><div class="browser browser--full"><img src="/assets/sg/programmes.jpg" alt="Programmes page recommending bootcamps for a data analyst career goal" width="900" height="1080" loading="lazy"></div><figcaption>Programmes filtered by the student's goal</figcaption></figure>
-              <figure class="rv"><div class="browser browser--full"><img src="/assets/sg/wow-intel.jpg" alt="WoW Intelligence market dashboard" width="625" height="664" loading="lazy"></div><figcaption>WoW Intelligence</figcaption></figure>
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/sg/wow-intel.jpg" alt="WoW Intelligence market dashboard" width="972" height="1135" loading="lazy"></div><figcaption>WoW Intelligence</figcaption></figure>
             </div>
           </div>
         </section>
