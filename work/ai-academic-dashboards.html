@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI academic dashboards — Vaishnavi Vidwans</title>
-<meta name="description" content="One university platform, three very different jobs: career planning for students, daily operations for staff, and institutional control for admins.">
-<meta property="og:title" content="AI academic dashboards — Vaishnavi Vidwans">
-<meta property="og:description" content="One university platform, three very different jobs: career planning for students, daily operations for staff, and institutional control for admins.">
-<meta property="og:type" content="website">
+<title>Singularis WoW: a career engine for universities — Vaishnavi Vidwans</title>
+<meta name="description" content="Designing a 0→1 ed-tech platform for GCC and UK universities: job-market intelligence, skills and credit analytics, an AI aspiration engine for students, and dashboards for university admins.">
+<meta property="og:title" content="Singularis WoW — Vaishnavi Vidwans">
+<meta property="og:description" content="A 0→1 career engine for universities: student analytics, an AI aspiration engine and admin dashboards, designed by a team of two.">
+<meta property="og:type" content="article">
 <meta property="og:url" content="https://vaishnavi-folio-psi.vercel.app/work/ai-academic-dashboards">
 <meta property="og:image" content="https://vaishnavi-folio-psi.vercel.app/assets/cover-academic.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -15,10 +15,39 @@
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Playfair+Display:ital,wght@1,500..800&amp;family=Geist+Mono:wght@400..600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&amp;family=Bricolage+Grotesque:opsz,wght@12..96,300..800&amp;family=Playfair+Display:ital,wght@1,500..800&amp;family=Geist+Mono:wght@400..600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/case.css">
+<link rel="stylesheet" href="/assets/case-v2.css">
+<style>
+  .v2.sg { --sf: #6b4fd8; --sf-soft: #ebe5fb;
+    --stage: radial-gradient(120% 90% at 85% 0%, #e2d6ff 0%, transparent 60%), radial-gradient(90% 80% at 0% 100%, #f8d4e6 0%, transparent 55%), #eee9fb; }
+  .v2.sg .stage { max-height: 640px; }
+  .v2.sg .tradeoff { background: #efeafc; } .v2.sg .tradeoff b { color: #4a35a8; }
+  .v2.sg .timeline div:nth-child(3) { border-color: #cbbcf6; }
+  .v2 .timeline--5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  @media (max-width: 800px) { .v2 .timeline--5 { grid-template-columns: 1fr; } }
+  /* Aspiration breakdown diagram */
+  .v2 .tree { margin-top: 36px; display: grid; gap: 14px; }
+  .v2 .tree .lvl { display: grid; gap: 10px; }
+  .v2 .tree .lvl--1 { grid-template-columns: 1fr; }
+  .v2 .tree .lvl--2 { grid-template-columns: repeat(3, 1fr); }
+  .v2 .tree .lvl--3 { grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 700px) { .v2 .tree .lvl--2, .v2 .tree .lvl--3 { grid-template-columns: 1fr; } }
+  .v2 .tree .node { padding: 14px 16px; border-radius: 12px; border: 1px solid var(--line); background: #fff; font-size: 14.5px; line-height: 1.45; }
+  .v2 .tree .node small { display: block; font-family: var(--font-mono); font-size: 11px; color: var(--muted-2); margin-bottom: 4px; }
+  .v2 .tree .lvl--1 .node { background: var(--console); color: var(--console-fg); border-color: var(--console); font-family: var(--font-display); font-size: 1.15rem; }
+  .v2 .tree .lvl--1 .node small { color: var(--console-dim); }
+  .v2 .tree .lvl--2 .node { background: var(--sf-soft); border-color: #d6cbf7; }
+  .v2 .tree .bar { height: 6px; border-radius: 99px; background: #e7e2f3; margin-top: 10px; overflow: hidden; }
+  .v2 .tree .bar i { display: block; height: 100%; background: var(--sf); border-radius: 99px; }
+  .v2 .tree .lvl--3 .node ul { display: grid; gap: 6px; margin-top: 4px; }
+  .v2 .tree .lvl--3 .node li { padding-left: 20px; position: relative; color: var(--muted); }
+  .v2 .tree .lvl--3 .node li::before { content: ""; position: absolute; left: 0; top: .2em; width: 12px; height: 12px; border-radius: 4px; border: 1.5px solid var(--line-strong); }
+  .v2 .tree .lvl--3 .node li.done::before { background: var(--sf); border-color: var(--sf); }
+  .v2 .tree .arrow { text-align: center; font-family: var(--font-mono); font-size: 12px; color: var(--muted-2); }
+</style>
 </head>
-<body>
+<body class="v2 sg">
 <a class="skip" href="#main">Skip to content</a>
 <div class="progress" aria-hidden="true"></div>
 
@@ -36,70 +65,285 @@
 </div>
 
 <main id="main">
-  <section class="case-hero">
+  <section class="hero2">
     <div class="wrap">
       <a class="back" href="/#work">← All work</a>
-      <p class="eyebrow">Singularis · EdTech · GCC</p>
-      <h1>AI academic dashboards</h1>
-      <p class="tagline">One university platform, three very different jobs: career planning for students, daily operations for staff, and institutional control for admins.</p>
-      <ul class="pills"><li>AI</li><li>EdTech</li><li>Design system</li></ul>
-      <p class="hero-cta"><a class="btn btn--lg btn--cta" href="https://app.notion.so/p/Designing-AI-driven-academic-dashboards-for-3-user-personas-across-GCC-universities-2e71f8d66a6d8098b980e62c07a98036" target="_blank" rel="noopener">Read the full case study on Notion<span class="arr" aria-hidden="true">↗</span><span class="sr" style="position:absolute;left:-9999px">(opens in a new tab)</span></a></p>
-      <figure class="hero-shot"><img src="/assets/cover-academic.jpg" alt="WoW platform sign-in screen for a university, shown in a browser window" width="1600" height="1200" fetchpriority="high"></figure>
+      <p class="eyebrow">Singularis Ventures · EdTech · 0→1</p>
+      <h1>From "I want a job" to a plan</h1>
+      <p class="tagline">Singularis WoW (World of Work) is a career engine sold to universities across the GCC, the UK and India. Students get job-market intelligence, skills and credit analytics, and an AI agent that breaks a big ambition into goals they can actually work on. Universities get a dashboard to run it all.</p>
+
+      <dl class="meta">
+        <div><dt>My role</dt><dd>Senior product designer, leading a team of two</dd></div>
+        <div><dt>Duration</dt><dd>11 months · 2025–26</dd></div>
+        <div><dt>Worked with</dt><dd>Product managers, developers, the data team, university admins</dd></div>
+        <div><dt>Shipped</dt><dd>More than a dozen design modules, a design system and a live product</dd></div>
+        <div><dt>Tools</dt><dd>Figma, Microsoft Clarity, AI tools for synthesis</dd></div>
+      </dl>
+
+      <div class="stage rv" aria-label="Singularis WoW screens">
+        <figure class="browser browser--back"><img src="/assets/sg/wow-intel.jpg" alt="WoW Intelligence: job-market dashboard with sectors, hiring organisations, vacancies, job roles and top hiring sectors" width="625" height="664" fetchpriority="high"></figure>
+        <figure class="browser browser--front"><img src="/assets/sg/analytics.jpg" alt="Student insights and analytics: bank of credits, skills insights, recommendations and experiences in progress" width="581" height="736"></figure>
+      </div>
     </div>
   </section>
 
   <div class="wrap">
     <div class="case-body">
-      <nav class="toc" aria-label="On this page"><ul>
-        <li><a href="#ai-academic-dashboards-overview" data-jump="ai-academic-dashboards-overview">Overview</a></li>
-        <li><a href="#ai-academic-dashboards-research" data-jump="ai-academic-dashboards-research">Research insights</a></li>
-        <li><a href="#ai-academic-dashboards-personas" data-jump="ai-academic-dashboards-personas">Personas</a></li>
-        <li><a href="#ai-academic-dashboards-journey" data-jump="ai-academic-dashboards-journey">User journey</a></li>
-        <li><a href="#ai-academic-dashboards-approach" data-jump="ai-academic-dashboards-approach">Approach</a></li>
-        <li><a href="#ai-academic-dashboards-solution" data-jump="ai-academic-dashboards-solution">The solution</a></li>
-      </ul></nav>
+      <nav class="toc" aria-label="On this page">
+        <span class="toc__k">On this page</span>
+        <ul>
+          <li><a href="#sg-summary" data-jump="sg-summary">In short</a></li>
+          <li><a href="#sg-context" data-jump="sg-context">The business</a></li>
+          <li><a href="#sg-problem" data-jump="sg-problem">The problem</a></li>
+          <li><a href="#sg-people" data-jump="sg-people">Who it's for</a></li>
+          <li><a href="#sg-research" data-jump="sg-research">Research</a></li>
+          <li><a href="#sg-process" data-jump="sg-process">How we worked</a></li>
+          <li><a href="#sg-aspire" data-jump="sg-aspire">Aspiration engine</a></li>
+          <li><a href="#sg-decisions" data-jump="sg-decisions">Key decisions</a></li>
+          <li><a href="#sg-design" data-jump="sg-design">The product</a></li>
+          <li><a href="#sg-outcome" data-jump="sg-outcome">Outcome</a></li>
+          <li><a href="#sg-reflection" data-jump="sg-reflection">Reflection</a></li>
+        </ul>
+      </nav>
+
       <div>
-        <section class="cs" id="ai-academic-dashboards-overview" aria-labelledby="ai-academic-dashboards-overview-h">
-          <span class="cs__no">01 / 06</span>
-          <h2 id="ai-academic-dashboards-overview-h">Project overview</h2>
-          <p class="lead">As the sole product designer, I shaped an AI aspiration engine alongside persona-specific dashboards—recommendations, goals, and progress without forcing every user into the same generic home.</p>
-          <div class="pair">
-            <div><h3>Objective</h3><p>Give students, staff and admins each a home built for their own job, with an AI aspiration engine that turns goals into recommendations and progress.</p></div>
-            <div><h3>Problem statement</h3><p>A single generic home would serve none of the three groups: their jobs, decisions and data are very different.</p></div>
-            <div><h3>My role</h3><p>Sole product designer · Research, IA, aspiration-engine UX, analytics visualisation, and the product design system.</p></div>
-            <div><h3>Project focus</h3><p>AI · EdTech · Design system</p></div>
+        <section class="cs" id="sg-summary" aria-labelledby="sg-summary-h">
+          <p class="kicker"><b>00</b>In short</p>
+          <h2 id="sg-summary-h">One platform, two very different customers</h2>
+          <div class="tldr rv" style="margin-top:32px">
+            <div><small>The problem</small><p>Job boards list jobs. Final-year students also need to know which skills the market wants, how far they are from a role, and what to do this week to close the gap.</p></div>
+            <div><small>What I did</small><p>As the senior product designer at an early-stage startup, I took a 0→1 product from PRD to live code: student analytics, job-market intelligence, assessments, programmes, an AI aspiration agent and university admin dashboards.</p></div>
+            <div><small>The key idea</small><p>Turn messy, unstructured learning into something measurable. Every course, test and bootcamp feeds a student's skills, credits and career fit, and the university sees all of it.</p></div>
           </div>
         </section>
-        <section class="cs" id="ai-academic-dashboards-research" aria-labelledby="ai-academic-dashboards-research-h">
-          <span class="cs__no">02 / 06</span>
-          <h2 id="ai-academic-dashboards-research-h">User research insights</h2>
-          <div class="callout"><strong>Project signal</strong><p>The project framing separates three personas with three jobs: career planning, daily operations, and institutional control.</p></div>
+
+        <section class="cs" id="sg-context" aria-labelledby="sg-context-h">
+          <p class="kicker"><b>01</b>The business</p>
+          <h2 id="sg-context-h">A university founder's idea of the "world of work"</h2>
+          <div class="prose">
+            <p>Singularis grew out of the vision of the founder of Middle East College in Oman. He wanted an AI-assisted platform that universities in the GCC, the UK and India could adopt to help students get jobs and learn faster. The business model was B2B2C: we sold to university founders and senior admins, and they opened the platform to thousands of their students.</p>
+            <p>That meant every module had to win two audiences at once. It had to make sense to a 22-year-old looking for their first job, and it had to look convincing when a product manager demoed it to a university leadership team.</p>
+          </div>
         </section>
-        <section class="cs" id="ai-academic-dashboards-personas" aria-labelledby="ai-academic-dashboards-personas-h">
-          <span class="cs__no">03 / 06</span>
-          <h2 id="ai-academic-dashboards-personas-h">Key user personas</h2>
-          <div class="personas"><div class="persona"><span class="no">Persona 01</span><h3>Students</h3><p>Plan a career with recommendations, goals and visible progress.</p></div><div class="persona"><span class="no">Persona 02</span><h3>Staff</h3><p>Run daily operations from a view built for their work.</p></div><div class="persona"><span class="no">Persona 03</span><h3>Admins</h3><p>Keep institutional control with analytics across the university.</p></div></div>
-        </section>
-        <section class="cs" id="ai-academic-dashboards-journey" aria-labelledby="ai-academic-dashboards-journey-h">
-          <span class="cs__no">04 / 06</span>
-          <h2 id="ai-academic-dashboards-journey-h">User journey</h2>
-          <ol class="journey"><li><span class="no">01</span><h3>Sign in</h3><p>One university platform, entered by every persona.</p></li><li><span class="no">02</span><h3>Persona home</h3><p>Each person lands on a dashboard built for their job.</p></li><li><span class="no">03</span><h3>Recommendations</h3><p>The aspiration engine suggests next steps and goals.</p></li><li><span class="no">04</span><h3>Progress</h3><p>Goals and progress stay visible over time.</p></li></ol>
-        </section>
-        <section class="cs" id="ai-academic-dashboards-approach" aria-labelledby="ai-academic-dashboards-approach-h">
-          <span class="cs__no">05 / 06</span>
-          <h2 id="ai-academic-dashboards-approach-h">My approach to problem solving</h2>
-          <ol class="approach">
-            <li><span class="no">01</span><div><h3>Frame the real problem</h3><p>Turn stakeholder noise and user friction into one shared product question.</p></div></li>
-            <li><span class="no">02</span><div><h3>Design the decision surface</h3><p>Make the next useful action obvious, even when the system underneath is not.</p></div></li>
-            <li><span class="no">03</span><div><h3>Bring the system with you</h3><p>Carry patterns and principles beyond a single screen.</p></div></li>
-            <li><span class="no">04</span><div><h3>Leave evidence behind</h3><p>Use research signals and usability findings rather than invented numbers.</p></div></li>
+
+        <section class="cs" id="sg-problem" aria-labelledby="sg-problem-h">
+          <p class="kicker"><b>02</b>The problem</p>
+          <h2 id="sg-problem-h">Job boards don't tell you what to do next</h2>
+          <div class="prose">
+            <p>LinkedIn, Glassdoor and Indeed are good at listing jobs. In a world of work that changes every year, that isn't enough for a student in their final year. They need someone to guide them: which skills the market is hiring for, where they stand today, and what to do next.</p>
+          </div>
+          <ol class="pains rv">
+            <li><div><b>Learning that isn't recorded</b><span>Bootcamps, online courses and side projects count for a lot, but none of it appears on a transcript.</span></div></li>
+            <li><div><b>The job market is invisible</b><span>Students guess which roles and skills are in demand in their own region.</span></div></li>
+            <li><div><b>Big goals, no steps</b><span>"I want to be a data analyst" is a wish, not a plan.</span></div></li>
+            <li><div><b>Universities can't see outcomes</b><span>Admins have no single view of engagement, sign-ups, jobs or events across their student body.</span></div></li>
           </ol>
         </section>
-        <section class="cs" id="ai-academic-dashboards-solution" aria-labelledby="ai-academic-dashboards-solution-h">
-          <span class="cs__no">06 / 06</span>
-          <h2 id="ai-academic-dashboards-solution-h">The solution</h2>
-          <figure class="hero-shot solution__shot"><img src="/assets/cover-academic.jpg" alt="WoW platform sign-in screen for a university, shown in a browser window" width="1600" height="1200" loading="lazy"></figure>
-          <a class="btn btn--lg btn--cta" href="https://app.notion.so/p/Designing-AI-driven-academic-dashboards-for-3-user-personas-across-GCC-universities-2e71f8d66a6d8098b980e62c07a98036" target="_blank" rel="noopener">Read the full case study on Notion<span class="arr" aria-hidden="true">↗</span><span class="sr" style="position:absolute;left:-9999px">(opens in a new tab)</span></a>
+
+        <section class="cs" id="sg-people" aria-labelledby="sg-people-h">
+          <p class="kicker"><b>03</b>Who it's for</p>
+          <h2 id="sg-people-h">Students, and the people who run their university</h2>
+          <div class="grid grid--2 rv">
+            <article class="persona2 persona2--primary">
+              <div class="who"><span class="av" style="background:#6b4fd8">ST</span><div><h3>Final-year student</h3><p class="role">Graduating soon, looking for a first role</p></div></div>
+              <dl>
+                <dt>Needs to</dt><dd>Know which roles fit them, which skills they're missing, and get credit for the learning they do outside class.</dd>
+                <dt>Gets in the way</dt><dd>Generic job boards, too many courses to choose from, and no feedback on whether any of it is working.</dd>
+                <dt>Success looks like</dt><dd>A career goal broken into clear steps, a rising readiness score, and interviews.</dd>
+              </dl>
+              <p class="surface">→ Student portal and aspiration agent</p>
+            </article>
+            <article class="persona2">
+              <div class="who"><span class="av" style="background:#c2417a">UA</span><div><h3>University founder or senior admin</h3><p class="role">Buys the platform and answers for its results</p></div></div>
+              <dl>
+                <dt>Needs to</dt><dd>See sign-ups, engagement and revenue at a glance, manage roles and permissions, and run programmes, events, jobs and communities.</dd>
+                <dt>Gets in the way</dt><dd>Data spread across systems, and no proof that students are actually benefiting.</dd>
+                <dt>Success looks like</dt><dd>One dashboard to show the board, and controls they trust.</dd>
+              </dl>
+              <p class="surface">→ University admin portal</p>
+            </article>
+            <article class="persona2">
+              <div class="who"><span class="av" style="background:#4a6151">SF</span><div><h3>University staff</h3><p class="role">Run day-to-day operations</p></div></div>
+              <dl>
+                <dt>Needs to</dt><dd>Approve job postings, verify employers, schedule events and moderate communities.</dd>
+                <dt>Success looks like</dt><dd>Clear actions from each module card, without hunting through menus.</dd>
+              </dl>
+              <p class="surface">→ Platform modules</p>
+            </article>
+            <article class="persona2">
+              <div class="who"><span class="av" style="background:#8a6a00">RC</span><div><h3>Recruiters, coaches and mentors</h3><p class="role">The supply side of the platform</p></div></div>
+              <dl>
+                <dt>Needs to</dt><dd>Post roles and review applicants. Coaches need to get verified before they can guide students.</dd>
+                <dt>Success looks like</dt><dd>Reaching the right students, with trust built in.</dd>
+              </dl>
+              <p class="surface">→ HR recruitment and coach flows</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="cs" id="sg-research" aria-labelledby="sg-research-h">
+          <p class="kicker"><b>04</b>Research</p>
+          <h2 id="sg-research-h">Fast research in a fast startup</h2>
+          <div class="prose">
+            <p>We didn't have time for long studies, so research happened alongside delivery. I used <strong>user surveys</strong> for quantitative signals and <strong>user interviews</strong> for the qualitative side. I sat in on user sessions where PMs demoed prototypes and observed how people used them, and after release I studied <strong>Microsoft Clarity heatmaps</strong> to see where students actually clicked and where they gave up. I used AI meeting summaries from those sessions as a starting point for empathy maps.</p>
+            <p>For new modules I ran quick competitive studies. Before designing the student workspace, I studied how Goodnotes, Quizlet, Anki, Milanote, Todoist, MyStudyLife and others help students organise, revise and stay motivated.</p>
+          </div>
+          <div class="grid grid--3 rv">
+            <div class="card"><span class="tag">Insight 01</span><h3>Progress you can see keeps people coming back</h3><p>The study apps students love all show visible progress: streaks, progress bars, "you reviewed 20 cards today". That became a rule across our dashboards: every number needs a direction and a next step.</p></div>
+            <div class="card"><span class="tag">Insight 02</span><h3>Small wins beat big promises</h3><p>Quizlet's mini-games and Todoist's subtasks show the same thing: people engage with work broken into small pieces. That shaped the aspiration engine directly.</p></div>
+            <div class="card"><span class="tag">Insight 03</span><h3>AI needs context, not a blank chat</h3><p>Tools like Myndo let users save context so the AI doesn't need everything re-explained. Our agent had to know the student's goal, skills and history before they typed anything.</p></div>
+          </div>
+        </section>
+
+        <section class="cs" id="sg-process" aria-labelledby="sg-process-h">
+          <p class="kicker"><b>05</b>How we worked</p>
+          <h2 id="sg-process-h">From a long PRD to live code</h2>
+          <div class="prose"><p>Singularis was about a year old when I joined, and its design culture was just getting started. I set up much of how design worked there, and gave talks to the team on data-driven design thinking.</p></div>
+          <div class="timeline timeline--5 rv" role="list">
+            <div role="listitem"><b>Read the PRD</b><small>Clarify</small><p>Break down long PRDs into features, user stories and data dependencies</p></div>
+            <div role="listitem"><b>Explore</b><small>Wireframe</small><p>Use visual explorations and diagrams to compare layouts and journeys</p></div>
+            <div role="listitem"><b>Design</b><small>Hi-fi</small><p>Visual design, data visualisation, components and the design system</p></div>
+            <div role="listitem"><b>Test</b><small>Users</small><p>Prototype decks and live-code functional testing with users</p></div>
+            <div role="listitem"><b>Hand off</b><small>Ship</small><p>Annotated files, then a design–dev review and QA of the build</p></div>
+          </div>
+          <div class="grid grid--2 rv">
+            <div class="card"><span class="tag">System I introduced</span><h3>"In progress" vs "Done and delivered"</h3><p>I reorganised our Figma files so developers only saw designs ready to build. Work in progress lived separately. Developers never had to guess which version was final.</p></div>
+            <div class="card"><span class="tag">System I introduced</span><h3>A UX and visual design checklist</h3><p>Every module went through a checklist before handoff and again after build. We checked the implementation against the design and pushed back when it didn't match.</p></div>
+          </div>
+        </section>
+
+        <section class="cs" id="sg-aspire" aria-labelledby="sg-aspire-h">
+          <p class="kicker"><b>06</b>The aspiration engine</p>
+          <h2 id="sg-aspire-h">Breaking a big ambition into the next small step</h2>
+          <div class="prose">
+            <p>The aspiration agent is the heart of the student experience. A student sets one big career goal, and the agent breaks it into goals, then milestones, then tasks, each with a measure the student can actually hit. That goal then shapes the rest of the product: the programmes page opens with <em>"Your career goal is to start a career as a Data Analyst"</em> and recommends bootcamps that match.</p>
+          </div>
+          <div class="tree rv" aria-label="Example of how a goal is broken down">
+            <div class="lvl lvl--1"><div class="node"><small>Aspiration</small>Start a career as a data analyst</div></div>
+            <div class="arrow">↓ the agent breaks it into goals</div>
+            <div class="lvl lvl--2">
+              <div class="node"><small>Goal 1</small>Get confident with SQL and Python<div class="bar"><i style="width:70%"></i></div></div>
+              <div class="node"><small>Goal 2</small>Build a portfolio of two real analyses<div class="bar"><i style="width:35%"></i></div></div>
+              <div class="node"><small>Goal 3</small>Apply to five matched roles<div class="bar"><i style="width:10%"></i></div></div>
+            </div>
+            <div class="arrow">↓ each goal becomes milestones and tasks</div>
+            <div class="lvl lvl--3">
+              <div class="node"><ul><li class="done">Finish "SQL Query Mastery" assessment</li><li class="done">Python essentials test</li><li>Data analysis challenge</li></ul></div>
+              <div class="node"><ul><li class="done">Pick a public dataset</li><li>Publish analysis to portfolio</li><li>Get mentor feedback</li></ul></div>
+              <div class="node"><ul><li>Reach 60% career readiness</li><li>Tailor profile to role</li><li>Follow up on applications</li></ul></div>
+            </div>
+          </div>
+          <p class="cap">An illustrative example of how the engine structures a goal. The tasks link to real modules: assessments, the portfolio and the jobs board.</p>
+        </section>
+
+        <section class="cs" id="sg-decisions" aria-labelledby="sg-decisions-h">
+          <p class="kicker"><b>07</b>Key decisions</p>
+          <h2 id="sg-decisions-h">The calls that shaped the product</h2>
+
+          <div class="decision rv">
+            <div>
+              <span class="decision__n">Decision 01</span>
+              <h3>Turn informal learning into credits</h3>
+              <p>The most unusual idea in the product was a "bank of credits": a ledger that turns hours of formal and informal learning into indicative credits, which can later be converted into real academic credit. I designed it like a bank statement, because students already know how to read one. It shows total credits, then earned, indicative and converted credits, then formal and non-formal hours, with a single "convert credits" action.</p>
+              <div class="tradeoff"><b>Trade-off</b>"Indicative" is a hard idea to explain. Instead of a long explanation, each figure has a tooltip, and the empty state invites students to "start logging your learning" so a new account isn't just a row of zeros.</div>
+            </div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/sg/analytics-empty.jpg" alt="Empty state of the credits bank: no credits yet, with a start learning button, above recommendations and experiences in progress" width="497" height="736" loading="lazy"></figure></div>
+          </div>
+
+          <div class="decision decision--flip rv">
+            <div>
+              <span class="decision__n">Decision 02</span>
+              <h3>Market data first, then let students drill in</h3>
+              <p>WoW Intelligence opens with six headline numbers (sectors, hiring organisations, vacancies, postings, roles, locations), each with a trend arrow. Below them are the top hiring sectors and career trends by role and by skill. Every card can be clicked into a deeper view, like a sector-by-sector talent landscape filtered by country, so a curious student can keep going while a busy one gets the gist in seconds.</p>
+              <div class="tradeoff"><b>Trade-off</b>Six numbers at the top is a lot. Laying them out as three pairs makes them easier to scan, and the charts next to them carry the story.</div>
+            </div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/sg/sectors.jpg" alt="Sector-wise talent landscape: an expandable table of sectors with companies and job roles, filtered to Oman" width="411" height="483" loading="lazy"></figure></div>
+          </div>
+
+          <div class="decision rv">
+            <div>
+              <span class="decision__n">Decision 03</span>
+              <h3>Every chart ends in an action</h3>
+              <p>Dashboards fail when they're just there to look at. In the student analytics, every insight is paired with a next step. Skill gaps link to an assessment. Career alignment links to the jobs dashboard. Learning patterns come with a reminder. Applied jobs show their status and a "follow up" button. The career readiness score sits right above the roles it's matched to.</p>
+              <div class="tradeoff"><b>Trade-off</b>More buttons means more visual noise. I kept one main action per card in the brand pink and made everything else a quiet text link.</div>
+            </div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/sg/analytics-career.jpg" alt="Career opportunities with application statuses and follow-up actions, plus progression insights and learning activity analytics" width="581" height="413" loading="lazy"></figure></div>
+          </div>
+
+          <div class="decision decision--flip rv">
+            <div>
+              <span class="decision__n">Decision 04</span>
+              <h3>AI recommendations, labelled as AI</h3>
+              <p>The assessments hub mixes tests a university assigns with ones the AI recommends. I tagged the AI picks clearly as "AI recommended", next to who assigned each test, so students always know whether a suggestion came from their university or from the model. A skill radar gives the overall picture, and recent results sit beside it.</p>
+              <div class="tradeoff"><b>Trade-off</b>Labelling AI picks may make them feel less authoritative. That's the point: students should treat them as suggestions they can weigh, not instructions.</div>
+            </div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/sg/assess-light.jpg" alt="Assessments hub with completion stats, a skill radar, recent assessments and AI-recommended assessments" width="900" height="1230" loading="lazy"></figure></div>
+          </div>
+
+          <div class="decision rv">
+            <div>
+              <span class="decision__n">Decision 05</span>
+              <h3>Give admins key metrics and actions in one place</h3>
+              <p>The university admin dashboard has two sides. On the left are insights: revenue, sign-ups, active users, tickets and engagement, each with a time filter. On the right are actions: roles and permissions, trust and safety, and the modules admins run (programmes, events, jobs, communities). Each module card opens a focused dialogue, so admins act without losing their place.</p>
+              <div class="tradeoff"><b>Trade-off</b>Super-admin-only tools like billing and compliance stay out of the main view and sit behind role-based tabs. That keeps the everyday dashboard simple for regular admins.</div>
+            </div>
+            <div class="decision__media"><figure class="browser browser--full"><img src="/assets/sg/admin.jpg" alt="University admin dashboard with key metrics, sign-up charts, roles and permissions and platform modules, with a developer annotation" width="1037" height="736" loading="lazy"></figure></div>
+          </div>
+        </section>
+
+        <section class="cs" id="sg-design" aria-labelledby="sg-design-h">
+          <p class="kicker"><b>08</b>The product</p>
+          <h2 id="sg-design-h">A few of the modules</h2>
+          <div class="gallery">
+            <div class="gallery__head"><h3>Student insights and analytics</h3><p>Skills, credits, experiences and career fit in one view.</p></div>
+            <figure class="browser browser--full solo rv"><img src="/assets/sg/analytics.jpg" alt="Student insights and analytics dashboard" width="581" height="736" loading="lazy"></figure>
+          </div>
+          <div class="gallery">
+            <div class="gallery__head"><h3>Assessments, in light and dark</h3><p>The design system supported both themes from the start.</p></div>
+            <div class="duo">
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/sg/assess-light.jpg" alt="Assessments hub, light theme" width="900" height="1230" loading="lazy"></div><figcaption>Light theme</figcaption></figure>
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/sg/assess-dark.jpg" alt="Assessments hub, dark theme" width="900" height="1233" loading="lazy"></div><figcaption>Dark theme</figcaption></figure>
+            </div>
+          </div>
+          <div class="gallery">
+            <div class="gallery__head"><h3>Programmes and job-market intelligence</h3><p>Recommendations shaped by the student's own career goal.</p></div>
+            <div class="duo">
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/sg/programmes.jpg" alt="Programmes page recommending bootcamps for a data analyst career goal" width="900" height="1080" loading="lazy"></div><figcaption>Programmes filtered by the student's goal</figcaption></figure>
+              <figure class="rv"><div class="browser browser--full"><img src="/assets/sg/wow-intel.jpg" alt="WoW Intelligence market dashboard" width="625" height="664" loading="lazy"></div><figcaption>WoW Intelligence</figcaption></figure>
+            </div>
+          </div>
+        </section>
+
+        <section class="cs" id="sg-outcome" aria-labelledby="sg-outcome-h">
+          <p class="kicker"><b>09</b>Outcome</p>
+          <h2 id="sg-outcome-h">A live product, built by a team of two</h2>
+          <div class="prose">
+            <p>A junior designer and I delivered more than a dozen design modules, built the design system from scratch, and took the product from PRDs to a live, working platform. The designs also became the sales tool: the product managers used them to pitch and demo the platform to client universities.</p>
+          </div>
+          <div class="honest rv">
+            <b>Being straight about this</b>
+            <p>I don't have adoption numbers I can share, so I won't make any up. After launch we tracked behaviour with Microsoft Clarity heatmaps and planned next releases with the leadership team. If I were setting the success measures again, these are the ones I'd put in front of a university.</p>
+          </div>
+          <ul class="metrics rv">
+            <li><b>Students act on their goals</b><span>Share of students with an active aspiration, and how many of its tasks get completed each week</span></li>
+            <li><b>Learning becomes credit</b><span>Indicative credits logged, and how many get converted into academic credit each semester</span></li>
+            <li><b>Better job outcomes</b><span>Change in career readiness score over time, applications sent, and shortlist rate</span></li>
+            <li><b>Universities stay engaged</b><span>Weekly active admins, and how often they act from a module card</span></li>
+          </ul>
+        </section>
+
+        <section class="cs" id="sg-reflection" aria-labelledby="sg-reflection-h">
+          <p class="kicker"><b>10</b>Reflection</p>
+          <h2 id="sg-reflection-h">What a 0→1 startup taught me</h2>
+          <ol class="lessons rv">
+            <li><div><h3>Speed needs a system</h3><p>Shipping more than a dozen modules with two designers only worked because of the boring parts: one way of organising files, one checklist, one design system. If I did it again, I'd set those up in week one, not month three.</p></div></li>
+            <li><div><h3>Put research in the timeline, or it won't happen</h3><p>When work is driven by PRDs, research gets squeezed. Watching users try prototypes in live sessions and reading heatmaps after launch kept us honest. Next time I'd book a short round of usability testing before each major release, not after it.</p></div></li>
+            <li><div><h3>Data products need careful content checks</h3><p>On a dashboard, a wrong label or region quietly breaks trust. I'd add a content and data review to the handoff checklist, with the data team signing off on every chart's labels.</p></div></li>
+          </ol>
+          <div class="cta-row">
+            <a class="btn btn--lg btn--cta" href="https://drive.google.com/drive/folders/197WDg8aoq3gEexTvqdRGk5nH1wSdaeiw" target="_blank" rel="noopener">See the full design files<span class="arr" aria-hidden="true">↗</span><span class="sr" style="position:absolute;left:-9999px">(opens in a new tab)</span></a>
+            <a class="btn btn--ghost" href="/#contact">Talk to me about a project</a>
+          </div>
         </section>
       </div>
     </div>
@@ -108,7 +352,7 @@
   <section class="next" aria-label="Next project">
     <div class="wrap">
       <a href="/work/clinical-ai">
-        <span><small>Next project</small><h2>Clinical AI, with a human exit</h2></span>
+        <span><small>Next project</small><h2>An AI that answers to the psychiatrist</h2></span>
         <span class="thumb"><img src="/assets/cover-clinical-ai.jpg" alt="" loading="lazy" width="1600" height="1200"></span>
       </a>
     </div>
@@ -125,11 +369,16 @@
       Get in touch
     </a>
   </section>
-
-  <footer class="site-footer">
-    <span>© 2026 Vaishnavi Vidwans</span>
-  </footer>
+  <footer class="site-footer"><span>© 2026 Vaishnavi Vidwans</span></footer>
 </div>
 <script src="/assets/case.js" defer></script>
+<script>
+(function(){
+  var els=document.querySelectorAll('.v2 .rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>
