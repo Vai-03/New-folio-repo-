@@ -39,14 +39,48 @@
 <main id="main">
   <section class="hero">
     <div class="wrap">
-      <span class="status"><i aria-hidden="true"></i>Open to full-time product design roles · India &amp; remote</span>
-      <h1>I make complex things feel <em>clear, calm and trustworthy.</em></h1>
-      <p class="intro">I'm a <b>senior product designer</b> with 3+ years designing <b>AI-first and enterprise products</b>, from research and information architecture to tested, shipped interfaces. Most recently I led design on an agentic ed-tech platform. Before that, I worked on enterprise automation tools at IBM.</p>
-      <div class="ctas">
-        <a class="btn btn--lg" href="#work">See my work<span class="arr" aria-hidden="true">↓</span></a>
-        <a class="btn btn--line" href="https://drive.google.com/file/d/1bxC0xtoRAjOnIHmUFnmCZIp7BhijUJDT/view" target="_blank" rel="noopener">Download résumé ↗</a>
-        <a class="btn btn--line" href="https://www.linkedin.com/in/vaishnavi-vidwans/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <div class="hero__top">
+        <span class="status"><i aria-hidden="true"></i>Open to full-time product design roles · India &amp; remote</span>
+        <a class="badge" href="#work" aria-label="See selected work">
+          <svg viewBox="0 0 160 160" aria-hidden="true"><defs><path id="bc" d="M80,80 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0"/></defs>
+            <text textLength="388" lengthAdjust="spacing"><textPath href="#bc" startOffset="0" textLength="388" lengthAdjust="spacing">Product designer · AI &amp; enterprise · See my work · </textPath></text></svg>
+          <span class="badge__dot" aria-hidden="true">↘</span>
+        </a>
       </div>
+      <h1 class="hero__title" aria-label="I make complex things feel clear, calm and trustworthy."><span class="hl hl--a" aria-hidden="true"><span class="w"><span class="c">I</span></span> <span class="w"><span class="c">m</span><span class="c">a</span><span class="c">k</span><span class="c">e</span></span> <span class="w"><span class="c">c</span><span class="c">o</span><span class="c">m</span><span class="c">p</span><span class="c">l</span><span class="c">e</span><span class="c">x</span></span> <span class="w"><span class="c">t</span><span class="c">h</span><span class="c">i</span><span class="c">n</span><span class="c">g</span><span class="c">s</span></span> <span class="w"><span class="c">f</span><span class="c">e</span><span class="c">e</span><span class="c">l</span></span></span> <span class="hl hl--b" aria-hidden="true"><span class="w"><span class="c">c</span><span class="c">l</span><span class="c">e</span><span class="c">a</span><span class="c">r</span><span class="c">,</span></span> <span class="w"><span class="c">c</span><span class="c">a</span><span class="c">l</span><span class="c">m</span></span> <span class="w"><span class="c">a</span><span class="c">n</span><span class="c">d</span></span> <span class="w"><span class="c">t</span><span class="c">r</span><span class="c">u</span><span class="c">s</span><span class="c">t</span><span class="c">w</span><span class="c">o</span><span class="c">r</span><span class="c">t</span><span class="c">h</span><span class="c">y</span><span class="c">.</span></span></span></h1>
+      <div class="hero__grid">
+        <div>
+          <p class="intro">I'm a <b>senior product designer</b> with 3+ years designing <b>AI-first and enterprise products</b>, from research and IA to tested, shipped interfaces. Lately: agentic AI for students and clinicians. Before that: enterprise tools at IBM.</p>
+          <div class="ctas">
+            <a class="btn btn--lg" href="#work">See my work<span class="arr" aria-hidden="true">↓</span></a>
+            <a class="btn btn--line" href="https://drive.google.com/file/d/1bxC0xtoRAjOnIHmUFnmCZIp7BhijUJDT/view" target="_blank" rel="noopener">Résumé ↗</a>
+          </div>
+          <p class="offscreen"><span>Off-screen</span><b>Reader</b><b>Maker</b><b>Hiker</b><b>Meditator</b></p>
+        </div>
+
+        <section class="console" aria-labelledby="console-title">
+          <div class="console__bar"><span class="live" aria-hidden="true"></span><span id="console-title">For hiring managers</span><span class="state" id="console-state">idle</span></div>
+          <div class="console__body">
+            <form id="hire-form" novalidate>
+              <label for="hire-input">What are you hiring for?</label>
+              <div class="console__field">
+                <span class="prompt" aria-hidden="true">›</span>
+                <input id="hire-input" type="text" autocomplete="off" placeholder="e.g. AI agents for a B2B SaaS team">
+                <button type="submit">Match</button>
+              </div>
+            </form>
+            <div class="chips2" role="group" aria-label="Quick picks">
+              <button type="button" class="chip" data-q="ai agentic">AI &amp; agents</button><button type="button" class="chip" data-q="healthcare">Healthcare</button><button type="button" class="chip" data-q="dashboards data">Data dashboards</button><button type="button" class="chip" data-q="0-1 startup">0→1</button><button type="button" class="chip" data-q="mobile">Mobile</button><button type="button" class="chip" data-q="enterprise b2b">Enterprise</button>
+            </div>
+          </div>
+          <div class="console__out" id="console-out" aria-live="polite">
+            <p class="tl"><b>›</b><span class="caret">waiting for a role</span></p>
+            <p class="tl tl--dim"><b></b><span>Pick a chip or describe the role. I'll point you to the case studies that fit.</span></p>
+          </div>
+          <p class="console__note">A simple matcher, not a chatbot. For questions, try "Ask about my work".</p>
+        </section>
+      </div>
+
       <div class="proof" aria-label="Where I've worked">
         <span class="label">Experience at</span>
         <span class="org">IBM<small>UX &amp; visual designer</small></span>
@@ -55,6 +89,7 @@
         <span class="org">Symbiosis Institute of Design<small>B.Des</small></span>
       </div>
     </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee__track"><span>Agentic AI UX</span><i aria-hidden="true">✦</i><span>Data dashboards</span><i aria-hidden="true">✦</i><span>Design systems</span><i aria-hidden="true">✦</i><span>User research</span><i aria-hidden="true">✦</i><span>WCAG accessibility</span><i aria-hidden="true">✦</i><span>0→1 products</span><i aria-hidden="true">✦</i><span>Conversation design</span><i aria-hidden="true">✦</i><span>Prototyping</span><i aria-hidden="true">✦</i><span>Enterprise workflows</span><i aria-hidden="true">✦</i><span>Agentic AI UX</span><i aria-hidden="true">✦</i><span>Data dashboards</span><i aria-hidden="true">✦</i><span>Design systems</span><i aria-hidden="true">✦</i><span>User research</span><i aria-hidden="true">✦</i><span>WCAG accessibility</span><i aria-hidden="true">✦</i><span>0→1 products</span><i aria-hidden="true">✦</i><span>Conversation design</span><i aria-hidden="true">✦</i><span>Prototyping</span><i aria-hidden="true">✦</i><span>Enterprise workflows</span><i aria-hidden="true">✦</i></div></div>
   </section>
 
   <section class="section" id="work">
@@ -178,6 +213,7 @@
   <footer class="site-footer"><span>© 2026 Vaishnavi Vidwans</span><span>Designed and built with care in India</span></footer>
 </div>
 <script src="/assets/case.js" defer></script>
+<script src="/assets/home2.js" defer></script>
 <script>
 (function(){
   var els=document.querySelectorAll('.h2pg .rv');
